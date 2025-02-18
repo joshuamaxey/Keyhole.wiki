@@ -1,0 +1,299 @@
+# User Stories
+
+## Users
+
+### Sign Up
+
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+
+    - When I'm on the /signup page:
+
+        - I would like to be able to enter my preferred password on a clearly laid out form.
+        - I would like the website to automatically generate a unique username for me.
+        - I would like the option to provide an email and/or name, but it is not required.
+
+        - I would like the website to log me in upon successful completion of the sign-up form.
+
+        - So that I can seamlessly access the site's functionality.
+
+    - When I enter invalid data on the sign-up form:
+
+        - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+
+        - So that I can try again without needing to refill forms I entered valid data into.
+
+### Log In
+
+- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+
+    - When I'm on the /login page:
+
+        - I would like to be able to enter my username and password on a clearly laid out form.
+
+        - I would like the website to log me in upon successful completion of the log-in form.
+
+        - So that I can seamlessly access the site's functionality.
+
+    - When I enter invalid data on the log-in form:
+
+        - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+
+        - So that I can try again without needing to refill forms I entered valid data into.
+
+### Demo User
+
+- As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+
+    - When I'm on either the /signup or /login pages:
+
+        - I can click on a Demo User button to log me in and allow me access as a normal user.
+
+        - So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+### Log Out
+
+- As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
+
+    - While on any page of the site:
+
+        - I can log out of my account and be redirected to a home or login page.
+
+        - So that I can easily log out to keep my information secure.
+
+## Posts
+
+### Create Posts
+
+- As a logged-in user, I want to be able to create a new post.
+
+    - When I'm on the /new-post page:
+
+        - I can enter the post details (title, content, tags, community).
+
+        - I can submit the form to create the post.
+
+        - So that I can share my content with other users.
+
+### View Posts
+
+- As a user, I want to be able to view all posts.
+
+    - When I'm on the /posts page:
+
+        - I can see a list of all posts with details like title, content, tags, and community.
+
+        - So that I can browse and read posts created by other users.
+
+### Update Posts
+
+- As a logged-in user, I want to be able to update my posts.
+
+    - When I'm on the /posts/:id/edit page:
+
+        - I can modify the details of my post (title, content, tags, community).
+
+        - I can submit the form to save the changes.
+
+        - So that I can correct any mistakes or update the post as needed.
+
+### Delete Posts
+
+- As a logged-in user, I want to be able to delete my posts.
+
+    - When I'm on the /posts or /posts/:id page:
+
+        - I can click a "Delete" button to remove the post.
+
+        - So that I can manage and clean up my posts.
+
+## Comments
+
+### Create Comments
+
+- As a logged-in user, I want to be able to create new comments on posts.
+
+    - When I'm on the /posts/:id page:
+
+        - I can write and submit a comment.
+
+        - So that I can share my thoughts and engage in discussions.
+
+### View Comments
+
+- As a user, I want to be able to view all comments on a post.
+
+    - When I'm on the /posts/:id page:
+
+        - I can see a list of all comments with details like content and author.
+
+        - So that I can read the discussion around the post.
+
+### Update Comments
+
+- As a logged-in user, I want to be able to update my comments.
+
+    - When I'm on the /posts/:id/comments/:commentId/edit page:
+
+        - I can modify the content of my comment.
+
+        - I can submit the form to save the changes.
+
+        - So that I can correct any mistakes or update the comment as needed.
+
+### Delete Comments
+
+- As a logged-in user, I want to be able to delete my comments.
+
+    - When I'm on the /posts/:id or /posts/:id/comments/:commentId page:
+
+        - I can click a "Delete" button to remove the comment.
+
+        - So that I can manage and clean up my comments.
+
+## Communities
+
+### Create Communities
+
+- As a logged-in user, I want to be able to create new communities.
+
+    - When I'm on the /new-community page:
+
+        - I can enter the community details (name, description).
+
+        - I can submit the form to create the community.
+
+        - So that I can build a space for like-minded users to share content.
+
+### Join and Leave Communities
+
+- As a logged-in user, I want to be able to join and leave communities.
+
+    - When I'm on a community page:
+
+        - I can click a "Join" button to become a member of the community.
+        - I can click a "Leave" button to leave the community.
+
+        - So that I can manage my community memberships.
+
+### View Community Posts
+
+- As a user, I want to be able to view all posts within a community.
+
+    - When I'm on a community page:
+
+        - I can see a list of all posts with details like title, content, and author.
+
+        - So that I can browse and read posts related to the community.
+
+### Manage Communities
+
+- As a community creator, I want to be able to manage and moderate my community.
+
+    - When I'm on my community page:
+
+        - I can remove posts and ban users.
+
+        - So that I can ensure the community remains a safe and welcoming space.
+
+### Follow and Unfollow Communities
+
+- As a logged-in user, I want to be able to follow and unfollow communities.
+
+    - When I'm on a community page:
+
+        - I can click a "Follow" button to follow the community.
+        - I can click an "Unfollow" button to unfollow the community.
+
+        - So that I can stay updated on content from my favorite communities.
+
+## Tags
+
+### Add Tags to Posts
+
+- As a logged-in user, I want to be able to add tags to my posts.
+
+    - When I'm on the /new-post or /posts/:id/edit page:
+
+        - I can enter tags for my post.
+
+        - So that I can categorize my content and make it easier to find.
+
+### View Posts by Tag
+
+- As a user, I want to be able to view all posts associated with a specific tag.
+
+    - When I'm on a tag page:
+
+        - I can see a list of all posts with that tag.
+
+        - So that I can find content related to my interests.
+
+### Search Posts by Tag
+
+- As a user, I want to be able to search for posts by tags.
+
+    - When I'm on the /search page:
+
+        - I can enter a tag to search for posts.
+
+        - So that I can easily find posts related to a specific topic.
+
+## Likes
+
+### View Likes on Posts
+
+- As a user, I want to be able to view the likes on a post.
+
+    - When I'm on the /posts/:id page:
+
+        - I can see the number of likes on the post.
+
+        - So that I can gauge the popularity of the post.
+
+### Like and Unlike Posts
+
+- As a logged-in user, I want to be able to like and unlike posts.
+
+    - When I'm on the /posts/:id page:
+
+        - I can click a "Like" button to like the post.
+        - I can click an "Unlike" button to unlike the post.
+
+        - So that I can show my appreciation for content I enjoy.
+
+## Follows
+
+### View Followers and Following
+
+- As a logged-in user, I want to be able to view who I follow and who follows me.
+
+    - When I'm on the /profile page:
+
+        - I can see a list of users I follow and users who follow me.
+
+        - So that I can manage my connections.
+
+### Follow and Unfollow Users
+
+- As a logged-in user, I want to be able to follow and unfollow other users.
+
+    - When I'm on a user's profile page:
+
+        - I can click a "Follow" button to follow the user.
+        - I can click an "Unfollow" button to unfollow the user.
+
+        - So that I can stay updated on content from users I like.
+
+## Search
+
+### Search for User's Posts
+
+- As a user, I want to be able to search for specific user's posts.
+
+    - When I'm on the /search page:
+
+        - I can enter a username to search for their posts.
+
+        - So that I can find content from a specific user.
+
+### View Search Results
