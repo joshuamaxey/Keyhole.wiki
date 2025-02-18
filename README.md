@@ -1,4 +1,4 @@
-# Welcome to the Keyhole README!
+# Keyhole
 
 Link to our live application: https://keyhole-gzof.onrender.com
 
