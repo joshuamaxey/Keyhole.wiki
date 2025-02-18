@@ -4,9 +4,9 @@ This wiki includes:
 
 * README
 * Feature List
+* User Stories
 * DB Schema
 * Backend API documentation
 * Redux State Shape
-* User Stories
-* Wireframe
 * Frontend API Documentation
+* Wireframe
