@@ -42,3 +42,23 @@
 
 * Users should be able to search for specific user's posts
 * Users should be able to view the results of their search
+
+
+***
+
+
+## Anonymity and User Authentication
+
+* Users should be able to view content without logging in
+* Users must be authenticated to post comments, create posts, or modify content
+* Usernames will be automatically generated upon account creation
+* Required parameters for account creation: username and password
+* Optional parameters: email and name (both can be hidden if provided)
+* Users should be able to post anonymously (even when authenticated)
+
+## Content Moderation and Safety
+
+* Sitewide rules preventing users from posting personal information (e.g. addresses, phone numbers)
+* Users should not have the ability to send direct messages
+* Users should be able to report inappropriate content or users
+* Admins should be able to ban users and delete posts when necessary
