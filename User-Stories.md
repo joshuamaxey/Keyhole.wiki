@@ -297,3 +297,12 @@
         - So that I can find content from a specific user.
 
 ### View Search Results
+
+- As a user, I want to be able to view the results of my search.
+
+    - When I'm on the /search/results page:
+
+        - I can see a list of posts or users that match my search query.
+        - I can click on a post or user to view more details.
+
+        - So that I can easily find and explore content related to my search query.
