@@ -1,6 +1,6 @@
 ## Introduction
 
-
+User stories are concise, user-focused descriptions of functionality that capture the needs and goals of end-users. They articulate specific requirements from the perspective of the user and dive into the details of each feature, helping us to ensure that development is driven by user needs and priorities.
 
 ## Users
 
