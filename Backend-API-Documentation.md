@@ -413,11 +413,7 @@ Allows an authenticated user to delete one of their comments.
     }
     ```
 
-You're very welcome! 😊 I’m glad that explanation helped! Now, here are the **Communities** routes in isolation:  
-
----
-
-# **COMMUNITY ROUTES**  
+## **COMMUNITY ROUTES**  
 
 ### **Get All Communities**  
 Retrieves a list of all communities.  
