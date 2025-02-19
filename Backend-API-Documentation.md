@@ -412,3 +412,259 @@ Allows an authenticated user to delete one of their comments.
       "message": "Comment successfully deleted."
     }
     ```
+
+You're very welcome! 😊 I’m glad that explanation helped! Now, here are the **Communities** routes in isolation:  
+
+---
+
+# **COMMUNITY ROUTES**  
+
+### **Get All Communities**  
+Retrieves a list of all communities.  
+
+- **Require Authentication**: ❌ No  
+- **Request**  
+  - **Method**: `GET`  
+  - **Route Path**: `/api/communities`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "communities": [
+        {
+          "id": 1,
+          "name": "Tech Enthusiasts",
+          "description": "A community for tech lovers",
+          "creator_id": 5,
+          "created_at": "2024-01-15T12:00:00Z"
+        },
+        {
+          "id": 2,
+          "name": "Book Club",
+          "description": "A place for bookworms to unite",
+          "creator_id": 3,
+          "created_at": "2024-02-10T15:30:00Z"
+        }
+      ]
+    }
+    ```  
+
+---
+
+### **Get a Single Community by ID**  
+Retrieves details about a specific community.  
+
+- **Require Authentication**: ❌ No  
+- **Request**  
+  - **Method**: `GET`  
+  - **Route Path**: `/api/communities/:community_id`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "id": 1,
+      "name": "Tech Enthusiasts",
+      "description": "A community for tech lovers",
+      "creator_id": 5,
+      "created_at": "2024-01-15T12:00:00Z"
+    }
+    ```  
+
+- **Error Response: Community Not Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Community not found"
+    }
+    ```  
+
+---
+
+### **Create a Community**  
+Allows an authenticated user to create a new community.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `POST`  
+  - **Route Path**: `/api/communities`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "name": "Gaming Hub",
+      "description": "A community for gamers"
+    }
+    ```  
+
+- **Successful Response**  
+  - **Status Code**: `201 Created`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "id": 3,
+      "name": "Gaming Hub",
+      "description": "A community for gamers",
+      "creator_id": 7,
+      "created_at": "2024-03-05T18:45:00Z"
+    }
+    ```  
+
+- **Error Response: Missing Required Fields**  
+  - **Status Code**: `400 Bad Request`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+        "name": "Community name is required"
+      }
+    }
+    ```  
+
+---
+
+### **Update a Community**  
+Allows the creator of a community to update its details.  
+
+- **Require Authentication**: ✅ Yes (Must be the community creator)  
+- **Request**  
+  - **Method**: `PUT`  
+  - **Route Path**: `/api/communities/:community_id`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "name": "Updated Community Name",
+      "description": "An updated description for this community"
+    }
+    ```  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "id": 1,
+      "name": "Updated Community Name",
+      "description": "An updated description for this community",
+      "creator_id": 5,
+      "created_at": "2024-01-15T12:00:00Z"
+    }
+    ```  
+
+- **Error Response: Not Authorized**  
+  - **Status Code**: `403 Forbidden`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are not authorized to update this community"
+    }
+    ```  
+
+---
+
+### **Delete a Community**  
+Allows the creator of a community to delete it.  
+
+- **Require Authentication**: ✅ Yes (Must be the community creator)  
+- **Request**  
+  - **Method**: `DELETE`  
+  - **Route Path**: `/api/communities/:community_id`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `204 No Content`  
+
+- **Error Response: Not Authorized**  
+  - **Status Code**: `403 Forbidden`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are not authorized to delete this community"
+    }
+    ```  
+
+---
+
+### **Join a Community**  
+Allows an authenticated user to join a community.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `POST`  
+  - **Route Path**: `/api/communities/:community_id/join`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Successfully joined the community"
+    }
+    ```  
+
+- **Error Response: Already a Member**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are already a member of this community"
+    }
+    ```  
+
+---
+
+### **Leave a Community**  
+Allows an authenticated user to leave a community.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `DELETE`  
+  - **Route Path**: `/api/communities/:community_id/leave`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Successfully left the community"
+    }
+    ```  
+
+- **Error Response: Not a Member**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are not a member of this community"
+    }
+    ```  
