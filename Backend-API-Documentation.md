@@ -174,6 +174,126 @@ Creates a new user, logs them in as the current user, and returns the current us
     }
     ```
 
+## POST ROUTES
+
+### Get All Posts
+
+Retrieves a list of all posts.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * Route path: `/api/posts`
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "posts": [
+        {
+          "id": 1,
+          "user_id": 5,
+          "community_id": 2,
+          "content": "This is a sample post",
+          "created_at": "2025-02-18T12:34:56Z",
+          "updated_at": "2025-02-18T12:34:56Z"
+        }
+      ]
+    }
+    ```
+
+### Create a Post
+
+Creates a new post.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * Route path: `/api/posts`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "community_id": 2,
+      "content": "This is my new post"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 10,
+      "user_id": 5,
+      "community_id": 2,
+      "content": "This is my new post",
+      "created_at": "2025-02-18T12:34:56Z",
+      "updated_at": "2025-02-18T12:34:56Z"
+    }
+    ```
+
+### Update a Post
+
+Updates an existing post.
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * Route path: `/api/posts/:post_id`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "content": "This is my updated post"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 10,
+      "user_id": 5,
+      "community_id": 2,
+      "content": "This is my updated post",
+      "created_at": "2025-02-18T12:34:56Z",
+      "updated_at": "2025-02-18T13:00:00Z"
+    }
+    ```
+
+### Delete a Post
+
+Deletes a post.
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * Route path: `/api/posts/:post_id`
+  * Body: none
+
+* Successful Response
+  * Status Code: 204
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
 ## COMMENT ROUTES
 
 ### Get Comments for a Post
