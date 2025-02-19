@@ -200,8 +200,7 @@ Retrieves all comments associated with a specific post.
           "userId": 2,
           "content": "This is a comment.",
           "createdAt": "2025-02-18T12:00:00Z",
-          "updatedAt": "2025-02-18T12:00:00Z",
-          "anonymous": false
+          "updatedAt": "2025-02-18T12:00:00Z"
         }
       ]
     }
@@ -220,8 +219,7 @@ Allows an authenticated user to create a comment on a specific post.
   * Body:
     ```json
     {
-      "content": "This is my comment.",
-      "anonymous": false
+      "content": "This is my comment."
     }
     ```
 
@@ -237,8 +235,7 @@ Allows an authenticated user to create a comment on a specific post.
       "userId": 3,
       "content": "This is my comment.",
       "createdAt": "2025-02-18T12:30:00Z",
-      "updatedAt": "2025-02-18T12:30:00Z",
-      "anonymous": false
+      "updatedAt": "2025-02-18T12:30:00Z"
     }
     ```
 
@@ -271,8 +268,7 @@ Allows an authenticated user to update one of their comments.
       "userId": 3,
       "content": "Updated comment content.",
       "createdAt": "2025-02-18T12:30:00Z",
-      "updatedAt": "2025-02-18T12:45:00Z",
-      "anonymous": false
+      "updatedAt": "2025-02-18T12:45:00Z"
     }
     ```
 
