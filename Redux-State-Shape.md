@@ -1,4 +1,4 @@
-```
+```js
 const initialState = {
   session: {
     user: null,
