@@ -793,3 +793,196 @@ Allows an authenticated user to remove their like from a comment.
     }
     ```  
 
+Of course! Here are the **Tags** routes in isolation:  
+
+---
+
+## **TAG ROUTES**  
+
+### **Add Tags to a Post**  
+Allows an authenticated user to add tags to their own post.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `POST`  
+  - **Route Path**: `/api/posts/:post_id/tags`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "tags": ["Flask", "React", "Web Development"]
+    }
+    ```  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Tags added successfully",
+      "tags": ["Flask", "React", "Web Development"]
+    }
+    ```  
+
+- **Error Response: Invalid Tags**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Invalid tag format",
+      "errors": {
+        "tags": "Each tag must be a string and cannot exceed 50 characters"
+      }
+    }
+    ```  
+
+- **Error Response: Unauthorized**  
+  - **Status Code**: `403 Forbidden`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are not authorized to add tags to this post"
+    }
+    ```  
+
+### **Get Posts by Tag**  
+Retrieves all posts associated with a specific tag.  
+
+- **Require Authentication**: ❌ No  
+- **Request**  
+  - **Method**: `GET`  
+  - **Route Path**: `/api/tags/:tag_name/posts`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "tag": "Flask",
+      "posts": [
+        {
+          "id": 1,
+          "title": "Building a REST API with Flask",
+          "author": "johndoe",
+          "created_at": "2025-02-18T12:00:00Z"
+        },
+        {
+          "id": 2,
+          "title": "Why Flask is great for small projects",
+          "author": "janedoe",
+          "created_at": "2025-02-19T14:30:00Z"
+        }
+      ]
+    }
+    ```  
+
+- **Error Response: No Posts Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "No posts found for this tag"
+    }
+    ```  
+
+---
+
+### **Search for Tags**  
+Allows users to search for tags by name.  
+
+- **Require Authentication**: ❌ No  
+- **Request**  
+  - **Method**: `GET`  
+  - **Route Path**: `/api/tags/search?query=:search_term`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "results": [
+        "Flask",
+        "React",
+        "Web Development"
+      ]
+    }
+    ```  
+
+- **Error Response: No Tags Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "No tags found matching your search"
+    }
+    ```  
+You're absolutely right! Here's the additional route for **removing tags from a post**:  
+
+---
+
+### **Remove Tags from a Post**  
+Allows an authenticated user to remove specific tags from their own post.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `DELETE`  
+  - **Route Path**: `/api/posts/:post_id/tags`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "tags": ["Flask", "React"]
+    }
+    ```  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Tags removed successfully",
+      "tags": ["Web Development"]
+    }
+    ```  
+
+- **Error Response: Invalid Tags**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Invalid tag format",
+      "errors": {
+        "tags": "Each tag must be a string and cannot exceed 50 characters"
+      }
+    }
+    ```  
+
+- **Error Response: Unauthorized**  
+  - **Status Code**: `403 Forbidden`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are not authorized to remove tags from this post"
+    }
+    ```  
+
+- **Error Response: Tag Not Found on Post**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "One or more tags were not found on this post"
+    }
+    ```  
