@@ -664,3 +664,132 @@ Allows an authenticated user to leave a community.
       "message": "You are not a member of this community"
     }
     ```  
+
+## **LIKE ROUTES**  
+
+### **Like a Post**  
+Allows an authenticated user to like a post.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `POST`  
+  - **Route Path**: `/api/posts/:post_id/like`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Post liked successfully",
+      "likes_count": 12
+    }
+    ```  
+
+- **Error Response: Already Liked**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You have already liked this post"
+    }
+    ```  
+
+---
+
+### **Unlike a Post**  
+Allows an authenticated user to remove their like from a post.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `DELETE`  
+  - **Route Path**: `/api/posts/:post_id/like`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Post unliked successfully",
+      "likes_count": 11
+    }
+    ```  
+
+- **Error Response: Not Liked Yet**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You have not liked this post"
+    }
+    ```  
+
+---
+
+### **Like a Comment**  
+Allows an authenticated user to like a comment.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `POST`  
+  - **Route Path**: `/api/comments/:comment_id/like`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Comment liked successfully",
+      "likes_count": 5
+    }
+    ```  
+
+- **Error Response: Already Liked**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You have already liked this comment"
+    }
+    ```  
+
+---
+
+### **Unlike a Comment**  
+Allows an authenticated user to remove their like from a comment.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `DELETE`  
+  - **Route Path**: `/api/comments/:comment_id/like`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Comment unliked successfully",
+      "likes_count": 4
+    }
+    ```  
+
+- **Error Response: Not Liked Yet**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You have not liked this comment"
+    }
+    ```  
+
