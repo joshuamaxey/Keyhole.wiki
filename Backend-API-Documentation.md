@@ -4,7 +4,7 @@
 
 Returns the information about the current user that is logged in.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: GET
   * Route path: `/api/session/current`
@@ -43,7 +43,7 @@ Returns the information about the current user that is logged in.
 
 Logs in a current user with valid credentials and returns the current user's information.
 
-* Require Authentication: false
+* Require Authentication: ❌ No
 * Request
   * Method: POST
   * Route path: `/api/session/login`
@@ -107,7 +107,7 @@ Logs in a current user with valid credentials and returns the current user's inf
 
 Creates a new user, logs them in as the current user, and returns the current user's information.
 
-* Require Authentication: false
+* Require Authentication: ❌ No
 * Request
   * Method: POST
   * Route path: `/api/session/signup`
@@ -180,7 +180,7 @@ Creates a new user, logs them in as the current user, and returns the current us
 
 Retrieves a list of all posts.
 
-* Require Authentication: false
+* Require Authentication: ❌ No
 * Request
   * Method: GET
   * Route path: `/api/posts`
@@ -211,7 +211,7 @@ Retrieves a list of all posts.
 
 Creates a new post.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: POST
   * Route path: `/api/posts`
@@ -247,7 +247,7 @@ Creates a new post.
 
 Updates an existing post.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: PUT
   * Route path: `/api/posts/:post_id`
@@ -282,7 +282,7 @@ Updates an existing post.
 
 Deletes a post.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: DELETE
   * Route path: `/api/posts/:post_id`
@@ -300,7 +300,7 @@ Deletes a post.
 
 Retrieves all comments associated with a specific post.
 
-* Require Authentication: false
+* Require Authentication: ❌ No
 * Request
   * Method: GET
   * Route path: `/api/posts/:postId/comments`
@@ -330,7 +330,7 @@ Retrieves all comments associated with a specific post.
 
 Allows an authenticated user to create a comment on a specific post.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: POST
   * Route path: `/api/posts/:postId/comments`
@@ -363,7 +363,7 @@ Allows an authenticated user to create a comment on a specific post.
 
 Allows an authenticated user to update one of their comments.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: PUT
   * Route path: `/api/comments/:commentId`
@@ -396,7 +396,7 @@ Allows an authenticated user to update one of their comments.
 
 Allows an authenticated user to delete one of their comments.
 
-* Require Authentication: true
+* Require Authentication: ✅ Yes 
 * Request
   * Method: DELETE
   * Route path: `/api/comments/:commentId`
@@ -984,5 +984,184 @@ Allows an authenticated user to remove specific tags from their own post.
     ```json
     {
       "message": "One or more tags were not found on this post"
+    }
+    ```  
+
+## **FOLLOW ROUTES**  
+
+### **Follow a User**  
+Allows an authenticated user to follow another user.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `POST`  
+  - **Route Path**: `/api/users/:user_id/follow`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Successfully followed user",
+      "following": {
+        "id": 2,
+        "username": "janedoe"
+      }
+    }
+    ```  
+
+- **Error Response: Already Following**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are already following this user"
+    }
+    ```  
+
+- **Error Response: Cannot Follow Self**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You cannot follow yourself"
+    }
+    ```  
+
+- **Error Response: User Not Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "User not found"
+    }
+    ```  
+
+---
+
+### **Unfollow a User**  
+Allows an authenticated user to unfollow another user.  
+
+- **Require Authentication**: ✅ Yes  
+- **Request**  
+  - **Method**: `DELETE`  
+  - **Route Path**: `/api/users/:user_id/unfollow`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "message": "Successfully unfollowed user"
+    }
+    ```  
+
+- **Error Response: Not Following User**  
+  - **Status Code**: `400 Bad Request`  
+  - **Body**:  
+    ```json
+    {
+      "message": "You are not following this user"
+    }
+    ```  
+
+- **Error Response: User Not Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "User not found"
+    }
+    ```  
+
+---
+
+### **Get List of Users a User is Following**  
+Retrieves a list of users that a given user is following.  
+
+- **Require Authentication**: ❌ No  
+- **Request**  
+  - **Method**: `GET`  
+  - **Route Path**: `/api/users/:user_id/following`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "user_id": 1,
+      "following": [
+        {
+          "id": 2,
+          "username": "janedoe"
+        },
+        {
+          "id": 3,
+          "username": "alexsmith"
+        }
+      ]
+    }
+    ```  
+
+- **Error Response: User Not Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "User not found"
+    }
+    ```  
+
+---
+
+### **Get List of Users Following a User**  
+Retrieves a list of users who are following a given user.  
+
+- **Require Authentication**: ❌ No  
+- **Request**  
+  - **Method**: `GET`  
+  - **Route Path**: `/api/users/:user_id/followers`  
+  - **Body**: None  
+
+- **Successful Response**  
+  - **Status Code**: `200 OK`  
+  - **Headers**:  
+    - `Content-Type: application/json`  
+  - **Body**:  
+    ```json
+    {
+      "user_id": 1,
+      "followers": [
+        {
+          "id": 4,
+          "username": "michaeljones"
+        },
+        {
+          "id": 5,
+          "username": "emilywilson"
+        }
+      ]
+    }
+    ```  
+
+- **Error Response: User Not Found**  
+  - **Status Code**: `404 Not Found`  
+  - **Body**:  
+    ```json
+    {
+      "message": "User not found"
     }
     ```  
