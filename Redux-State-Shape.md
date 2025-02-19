@@ -1,3 +1,4 @@
+```
 const initialState = {
   session: {
     user: null,
@@ -17,3 +18,4 @@ const initialState = {
     error: null,
   }
 };
+```
