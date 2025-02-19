@@ -1,6 +1,6 @@
 ## Introduction
 
-The Backend API Documentation provides a guide to the endpoints and functionalities of the Keyhole application. It is organized by feature and outlines the available routes, request methods, expected request bodies, and the structure of both successful and error responses. By understanding the API, we can effectively interact with the backend services. 
+The Backend API Documentation provides a guide to the endpoints and functionalities of the Keyhole application. It is organized by feature and outlines the available routes, request methods, expected request bodies, and the structure of both successful and error responses. Understanding the API helps us to effectively interact with the backend services of the application.
 
 ## USER ROUTES
 
