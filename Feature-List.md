@@ -1,4 +1,8 @@
-# Application Features:
+## Introduction
+
+The Feature List provides an overview of the key functionalities and capabilities of the Keyhole application. It serves as a high-level blueprint for the development process, acting as a foundation for more detailed planning and helping us to ensure that all necessary functionalities are identified and accounted for.
+
+## Application Features:
 
 * Posts
 * Comments
