@@ -18,4 +18,80 @@ const initialState = {
     error: null,
   }
 };
+
+const state = {
+  session: {
+    user: 1,
+  },
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "johndoe",
+        email: "john.doe@example.com",
+        name: "John Doe",
+        createdAt: "2025-01-23T12:00:00",
+        updatedAt: "2025-01-23T12:00:00",
+      },
+      2: {
+        id: 2,
+        username: "janesmith",
+        email: "jane.smith@example.com",
+        name: "Jane Smith",
+        createdAt: "2025-01-23T12:10:00",
+        updatedAt: "2025-01-23T12:00:00",
+      },
+    },
+    posts: {
+      1: {
+        id: 1,
+        userId: 1,
+        communityId: 1,
+        content: "This is a post",
+        createdAt: "2025-02-19T12:00:00Z",
+        updatedAt: "2025-02-19T12:00:00Z",
+        tags: [1, 2],
+      },
+    },
+    comments: {
+      1: {
+        id: 1,
+        postId: 1,
+        userId: 3,
+        content: "This was a great post!",
+        createdAt: "2025-02-19T13:00:00",
+        updatedAt: "2025-02-19T13:10:00",
+      },
+    },
+    communities: {
+      1: {
+        id: 1,
+        name: "Tech Enthusiasts",
+        description: "A community for tech lovers",
+        creatorId: 1,
+        createdAt: "2025-01-23T12:10:00",
+        updatedAt: "2025-01-23T12:20:00",
+        members: [1, 2],
+      },
+    },
+    tags: {
+      1: { id: 1, name: "Tech" },
+      2: { id: 2, name: "Science" },
+    },
+    likes: {
+      1: { id: 1, postId: 1, userId: 1, createdAt: "2025-02-19T12:15:00Z" },
+    },
+    follows: {
+      1: { id: 1, followerId: 1, followedId: 2, createdAt: "2025-02-19T12:20:00Z" },
+    },
+    communityMembers: {
+      1: { id: 1, communityId: 1, userId: 1, joinedAt: "2025-01-23T12:10:00" },
+      2: { id: 2, communityId: 1, userId: 2, joinedAt: "2025-01-23T12:15:00" },
+    },
+  },
+  ui: {
+    loading: false,
+    error: null,
+  }
+};
 ```
