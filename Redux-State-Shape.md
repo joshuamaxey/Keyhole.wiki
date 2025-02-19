@@ -1,10 +1,24 @@
-
+## Redux and State Management
 
 Redux is a state management library that helps manage the state of our application. By maintaining a well-defined and predictable state shape, we ensure that our application stays organized, scalable, and easy to debug. In Keyhole, our state is divided into different slices of state. Each is responsible for a specific part of the application.
 
+## Initial State
+
 Our initial state is structured into three main slices: session, entities, and UI.
 
-The 
+### Session
+
+The session state stores information about the current logged-in user.
+
+### Entities
+
+The entities state contains the main entities in the application. Each entity is stored as an object wherein the keys are entity IDs and the values are the entity data.
+
+### UI
+
+The UI state stores information related to the user interface, such as loading states and error messages.
+
+## Example State Object
 
 ```js
 const initialState = {
