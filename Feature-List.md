@@ -1,3 +1,12 @@
+# Application Features:
+
+* Posts
+* Comments
+* Communities
+* Likes
+* Tags
+* Follows
+
 ## Posts
 
 * Users should be able to view all posts
