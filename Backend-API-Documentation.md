@@ -173,3 +173,126 @@ Creates a new user, logs them in as the current user, and returns the current us
       }
     }
     ```
+
+## COMMENT ROUTES
+
+### Get Comments for a Post
+
+Retrieves all comments associated with a specific post.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * Route path: `/api/posts/:postId/comments`
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "comments": [
+        {
+          "id": 1,
+          "postId": 10,
+          "userId": 2,
+          "content": "This is a comment.",
+          "createdAt": "2025-02-18T12:00:00Z",
+          "updatedAt": "2025-02-18T12:00:00Z",
+          "anonymous": false
+        }
+      ]
+    }
+    ```
+
+### Create a Comment
+
+Allows an authenticated user to create a comment on a specific post.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * Route path: `/api/posts/:postId/comments`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "content": "This is my comment.",
+      "anonymous": false
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "id": 2,
+      "postId": 10,
+      "userId": 3,
+      "content": "This is my comment.",
+      "createdAt": "2025-02-18T12:30:00Z",
+      "updatedAt": "2025-02-18T12:30:00Z",
+      "anonymous": false
+    }
+    ```
+
+### Update a Comment
+
+Allows an authenticated user to update one of their comments.
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * Route path: `/api/comments/:commentId`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "content": "Updated comment content."
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "id": 2,
+      "postId": 10,
+      "userId": 3,
+      "content": "Updated comment content.",
+      "createdAt": "2025-02-18T12:30:00Z",
+      "updatedAt": "2025-02-18T12:45:00Z",
+      "anonymous": false
+    }
+    ```
+
+### Delete a Comment
+
+Allows an authenticated user to delete one of their comments.
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * Route path: `/api/comments/:commentId`
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Comment successfully deleted."
+    }
+    ```
