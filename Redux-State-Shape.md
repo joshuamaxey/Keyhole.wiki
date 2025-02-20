@@ -30,7 +30,6 @@ const initialState = {
     posts: {},
     comments: {},
     communities: {},
-    tags: {},
     likes: {},
     follows: {},
     communityMembers: {},
@@ -95,10 +94,6 @@ const state = {
         updatedAt: "2025-01-23T12:20:00",
         members: [1, 2],
       },
-    },
-    tags: {
-      1: { id: 1, name: "Tech" },
-      2: { id: 2, name: "Science" },
     },
     likes: {
       1: { id: 1, postId: 1, userId: 1, createdAt: "2025-02-19T12:15:00Z" },
