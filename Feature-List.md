@@ -33,12 +33,6 @@ The Feature List provides an overview of the key functionalities and capabilitie
 * Community creators should be able to manage and moderate their communities (e.g., remove posts, ban users)
 * Users should be able to follow and unfollow communities
 
-## Tags
-
-* Users should be able to add tags to their posts
-* Users should be able to view all posts associated with a specific tag
-* Users should be able to search for posts by tags
-
 ## Likes
 
 * Users should be able to view the likes on a post
