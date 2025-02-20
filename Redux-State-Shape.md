@@ -71,7 +71,6 @@ const state = {
         content: "This is a post",
         createdAt: "2025-02-19T12:00:00Z",
         updatedAt: "2025-02-19T12:00:00Z",
-        tags: [1, 2],
       },
     },
     comments: {
