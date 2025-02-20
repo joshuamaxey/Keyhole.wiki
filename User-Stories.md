@@ -208,38 +208,6 @@ User stories are concise, user-focused descriptions of functionality that captur
 
         - So that I can stay updated on content from my favorite communities.
 
-## Tags
-
-### Add Tags to Posts
-
-- As a logged-in user, I want to be able to add tags to my posts.
-
-    - When I'm on the /new-post or /posts/:id/edit page:
-
-        - I can enter tags for my post.
-
-        - So that I can categorize my content and make it easier to find.
-
-### View Posts by Tag
-
-- As a user, I want to be able to view all posts associated with a specific tag.
-
-    - When I'm on a tag page:
-
-        - I can see a list of all posts with that tag.
-
-        - So that I can find content related to my interests.
-
-### Search Posts by Tag
-
-- As a user, I want to be able to search for posts by tags.
-
-    - When I'm on the /search page:
-
-        - I can enter a tag to search for posts.
-
-        - So that I can easily find posts related to a specific topic.
-
 ## Likes
 
 ### View Likes on Posts
@@ -285,26 +253,3 @@ User stories are concise, user-focused descriptions of functionality that captur
         - I can click an "Unfollow" button to unfollow the user.
 
         - So that I can stay updated on content from users I like.
-
-## Search
-
-### Search for User's Posts
-
-- As a user, I want to be able to search for specific user's posts.
-
-    - When I'm on the /search page:
-
-        - I can enter a username to search for their posts.
-
-        - So that I can find content from a specific user.
-
-### View Search Results
-
-- As a user, I want to be able to view the results of my search.
-
-    - When I'm on the /search/results page:
-
-        - I can see a list of posts or users that match my search query.
-        - I can click on a post or user to view more details.
-
-        - So that I can easily find and explore content related to my search query.
