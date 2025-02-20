@@ -8,7 +8,6 @@ The Feature List provides an overview of the key functionalities and capabilitie
 * Comments
 * Communities
 * Likes
-* Tags
 * Follows
 
 ## Posts
@@ -44,13 +43,3 @@ The Feature List provides an overview of the key functionalities and capabilitie
 * Users should be able to view who they follow
 * Users should be able to follow another user
 * Users should be able to unfollow another user
-
-***
-
-## Anonymity and User Authentication
-
-* Users should be able to view content without logging in
-* Users must be authenticated to post comments, create posts, or modify content
-* Usernames will be automatically generated upon account creation
-* Required parameters for account creation: username and password
-* Optional parameters: email and name (both can be hidden if provided)
