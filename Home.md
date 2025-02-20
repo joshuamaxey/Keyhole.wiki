@@ -8,5 +8,5 @@ This wiki includes:
 * DB Schema
 * Backend API documentation
 * Redux State Shape
-* Frontend API Documentation
 * Wireframe
+* Frontend API Documentation
