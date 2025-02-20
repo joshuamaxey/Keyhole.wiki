@@ -70,7 +70,7 @@ User stories are concise, user-focused descriptions of functionality that captur
 
     - When I'm on the /new-post page:
 
-        - I can enter the post details (title, content, tags, community).
+        - I can enter the post details (title, content, community).
 
         - I can submit the form to create the post.
 
@@ -82,7 +82,7 @@ User stories are concise, user-focused descriptions of functionality that captur
 
     - When I'm on the /posts page:
 
-        - I can see a list of all posts with details like title, content, tags, and community.
+        - I can see a list of all posts with details like title, content, and community.
 
         - So that I can browse and read posts created by other users.
 
@@ -92,7 +92,7 @@ User stories are concise, user-focused descriptions of functionality that captur
 
     - When I'm on the /posts/:id/edit page:
 
-        - I can modify the details of my post (title, content, tags, community).
+        - I can modify the details of my post (title, content, community).
 
         - I can submit the form to save the changes.
 
