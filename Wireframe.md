@@ -76,13 +76,19 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ## Profile Detail
 
-> When a user clicks on their own Profile Card or the Profile Icon of another user, the feed will shift to display the Profile Detail page. This view shows the user's full bio, profile icon, name, and statistics (followers and following count). If the profile belongs to the current user, an EDIT button will be available to allow them to modify their bio. Below the Profile Detail card, a list of the selected user's posts will be displayed.
+> When a user clicks on their own Profile Card or the Profile Icon of another user, the feed will shift to display the Profile Detail page. This view shows the user's full bio, profile icon, name, and statistics (followers and following count). If the profile belongs to the current user, an EDIT button will be available to allow them to modify their bio. Below the Profile Detail card, a list of the selected user's posts will be displayed. If the user is viewing their own Profile Detail page, they will see an EDIT button on the Profile Detail car. If they're viewing another user's Profile Detail page, they will see a FOLLOW / UNFOLLOW button instead. 
 
 * Profile Detail
 * Communities
 * Profile
 
+### Current User
+
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/6d620f89-7a5d-47dc-b1d9-f49b7235b1e9" />
+
+### Another User
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/fa594a97-fb73-4a68-8634-a5c493b74df4" />
 
 ## Modals
 
