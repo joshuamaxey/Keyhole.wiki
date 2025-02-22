@@ -56,7 +56,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ## Post Detail
 
-> Clicking on a Post Card will shift the feed to show the Post Detail page. The Post Detail page shows a full view of the content of the post as well as the number of likes and comments. The post's comments will show beneath the post. If the post belongs to the current user, EDIT and DELETE buttons will also be visible.
+> Clicking on a Post Card will shift the feed to display the Post Detail page. The Post Detail page provides a full view of the content of the post, including the number of likes and comments. Comments related to the post will be displayed beneath the post. If the post belongs to the current user, EDIT and DELETE buttons will also be present, allowing the user to modify or remove their post.
 
 * Post Detail
 * Communities
@@ -66,7 +66,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ## Community Detail
 
-> Note that clicking the 'view' button on one of the community cards will apply a community filter to the feed, but will not navigate to that community's detail page. While on a certain 'community view' a user will still see their feed, including the Create Post Card, but their feed will only show posts from that community and any posts that they create will be posted to that community. To view a Community Detail Page (like below), a user can click the Community Card itself.
+> Clicking the 'VIEW' button on one of the community cards will apply a community filter to the feed, but will not navigate to that community's detail page. While on a specific 'community view,' users will still see their feed, including the Create Post Card, but the feed will only show posts from that community. Any posts created during this view will be posted to that community. To view a Community Detail Page, users can click the Community Card itself.
 
 * Community Detail
 * Communities
