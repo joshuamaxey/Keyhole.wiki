@@ -702,3 +702,129 @@ This section covers the routes used in the application for creating, viewing, up
 - **Headers**:
   - `Content-Type`: `application/json`
 - **Body**: none
+
+## Comments
+
+This section covers the routes used in the application for creating, viewing, updating, and deleting comments on posts.
+
+### Get Comments for a Post
+
+**Description**: Fetches all comments associated with a specific post.
+
+**Method**: `GET`
+
+**Route**: `/api/posts/:postId/comments`
+
+**Request Headers**: None
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "comments": [
+    {
+      "id": 1,
+      "postId": 10,
+      "userId": 2,
+      "content": "This is a comment.",
+      "createdAt": "2025-02-18T12:00:00Z",
+      "updatedAt": "2025-02-18T12:00:00Z"
+    }
+  ]
+}
+```
+
+### Create a Comment
+
+**Description**: Allows an authenticated user to create a comment on a specific post.
+
+**Method**: `POST`
+
+**Route**: `/api/posts/:postId/comments`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "content": "This is my comment."
+}
+```
+
+**Successful Response**:
+- **Status Code**: `201`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 2,
+  "postId": 10,
+  "userId": 3,
+  "content": "This is my comment.",
+  "createdAt": "2025-02-18T12:30:00Z",
+  "updatedAt": "2025-02-18T12:30:00Z"
+}
+```
+
+### Update a Comment
+
+**Description**: Allows an authenticated user to update one of their comments.
+
+**Method**: `PUT`
+
+**Route**: `/api/comments/:commentId`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "content": "Updated comment content."
+}
+```
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 2,
+  "postId": 10,
+  "userId": 3,
+  "content": "Updated comment content.",
+  "createdAt": "2025-02-18T12:30:00Z",
+  "updatedAt": "2025-02-18T12:45:00Z"
+}
+```
+
+### Delete a Comment
+
+**Description**: Allows an authenticated user to delete one of their comments.
+
+**Method**: `DELETE`
+
+**Route**: `/api/comments/:commentId`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `204`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**: none
