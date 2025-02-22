@@ -828,3 +828,266 @@ This section covers the routes used in the application for creating, viewing, up
 - **Headers**:
   - `Content-Type`: `application/json`
 - **Body**: none
+
+## Communities
+
+### Get All Communities
+
+**Description**: Retrieves a list of all communities.
+
+**Method**: `GET`
+
+**Route**: `/api/communities`
+
+**Request Headers**: None
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "communities": [
+    {
+      "id": 1,
+      "name": "Tech Enthusiasts",
+      "description": "A community for tech lovers",
+      "creator_id": 5,
+      "created_at": "2024-01-15T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Book Club",
+      "description": "A place for bookworms to unite",
+      "creator_id": 3,
+      "created_at": "2024-02-10T15:30:00Z"
+    }
+  ]
+}
+```
+
+### Get a Single Community by ID
+
+**Description**: Retrieves details about a specific community.
+
+**Method**: `GET`
+
+**Route**: `/api/communities/:community_id`
+
+**Request Headers**: None
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 1,
+  "name": "Tech Enthusiasts",
+  "description": "A community for tech lovers",
+  "creator_id": 5,
+  "created_at": "2024-01-15T12:00:00Z"
+}
+```
+
+**Error Response**:
+- **Status Code**: `404` (Community Not Found)
+- **Body**:
+
+```json
+{
+  "message": "Community not found"
+}
+```
+
+### Create a Community
+
+**Description**: Allows an authenticated user to create a new community.
+
+**Method**: `POST`
+
+**Route**: `/api/communities`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "name": "Gaming Hub",
+  "description": "A community for gamers"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `201`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 3,
+  "name": "Gaming Hub",
+  "description": "A community for gamers",
+  "creator_id": 7,
+  "created_at": "2024-03-05T18:45:00Z"
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Missing Required Fields)
+- **Body**:
+
+```json
+{
+  "message": "Bad Request",
+  "errors": {
+    "name": "Community name is required"
+  }
+}
+```
+
+### Update a Community
+
+**Description**: Allows the creator of a community to update its details.
+
+**Method**: `PUT`
+
+**Route**: `/api/communities/:community_id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "name": "Updated Community Name",
+  "description": "An updated description for this community"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 1,
+  "name": "Updated Community Name",
+  "description": "An updated description for this community",
+  "creator_id": 5,
+  "created_at": "2024-01-15T12:00:00Z"
+}
+```
+
+**Error Response**:
+- **Status Code**: `403` (Not Authorized)
+- **Body**:
+
+```json
+{
+  "message": "You are not authorized to update this community"
+}
+```
+
+### Delete a Community
+
+**Description**: Allows the creator of a community to delete it.
+
+**Method**: `DELETE`
+
+**Route**: `/api/communities/:community_id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `204`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**: None
+
+**Error Response**:
+- **Status Code**: `403` (Not Authorized)
+- **Body**:
+
+```json
+{
+  "message": "You are not authorized to delete this community"
+}
+```
+
+### Join a Community
+
+**Description**: Allows an authenticated user to join a community.
+
+**Method**: `POST`
+
+**Route**: `/api/communities/:community_id/join`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "Successfully joined the community"
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Already a Member)
+- **Body**:
+
+```json
+{
+  "message": "You are already a member of this community"
+}
+```
+
+### Leave a Community
+
+**Description**: Allows an authenticated user to leave a community.
+
+**Method**: `DELETE`
+
+**Route**: `/api/communities/:community_id/leave`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Body**:
+
+```json
+{
+  "message": "Successfully left the community"
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Not a Member)
+- **Body**:
+
+```json
+{
+  "message": "You are not a member of this community"
+}
+```
