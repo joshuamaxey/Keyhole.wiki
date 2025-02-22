@@ -4,13 +4,7 @@ The Keyhole frontend API is designed to facilitate interactions between the clie
 
 ## Authentication 
 
-These authentication routes handle user registration (Sign Up), logging in, logging out, and session management. The frontend communicates with the backend API to perform these authentication tasks. Each authentication route includes information about the method, endpoint, request headers, request body, and possible responses. 
-
-## Authentication
-
-### Overview
-
-This section covers the authentication routes used in the application, including Sign Up, Log In, Log Out, and session management. The frontend interacts with the backend API to handle user authentication and session management.
+These authentication routes handle user registration (Sign Up), logging in, logging out, and session management. The frontend communicates with the backend API to handle these authentication tasks. Each authentication route includes information about the method, endpoint, request headers, request body, and possible responses. 
 
 ### Sign Up
 
