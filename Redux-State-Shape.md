@@ -49,16 +49,12 @@ const state = {
       1: {
         id: 1,
         username: "johndoe",
-        email: "john.doe@example.com",
-        name: "John Doe",
         createdAt: "2025-01-23T12:00:00",
         updatedAt: "2025-01-23T12:00:00",
       },
       2: {
         id: 2,
         username: "janesmith",
-        email: "jane.smith@example.com",
-        name: "Jane Smith",
         createdAt: "2025-01-23T12:10:00",
         updatedAt: "2025-01-23T12:00:00",
       },
