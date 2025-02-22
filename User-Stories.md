@@ -107,42 +107,40 @@ Absolutely, let's update the User Stories to reflect the changes you've describe
 
 - As a logged-in user, I want to be able to create new comments on posts.
 
-    - When I'm on the /posts/:id page:
-
-        - I can write and submit a comment.
-
+    - When I'm on the homepage and click the "COMMENT" button on a post:
+    
+        - I can open a modal where I can write and submit my comment.
         - So that I can share my thoughts and engage in discussions.
 
 ### View Comments
 
 - As a user, I want to be able to view all comments on a post.
 
-    - When I'm on the /posts/:id page:
-
-        - I can see a list of all comments with details like content and author.
-
+    - When I click on a Post Card to view the Post Detail page:
+    
+        - I can see the full content of the post, along with a list of all comments with details like content and author.
         - So that I can read the discussion around the post.
 
 ### Update Comments
 
 - As a logged-in user, I want to be able to update my comments.
 
-    - When I'm on the /posts/:id/comments/:commentId/edit page:
-
-        - I can modify the content of my comment.
-
+    - When I click on a Post Card to view the Post Detail page and see my comment:
+    
+        - I can see the full content of my comment, along with EDIT and DELETE buttons if I am the author.
+        - I can click the "EDIT" button to open a modal where I can modify the content of my comment.
         - I can submit the form to save the changes.
-
         - So that I can correct any mistakes or update the comment as needed.
 
 ### Delete Comments
 
 - As a logged-in user, I want to be able to delete my comments.
 
-    - When I'm on the /posts/:id or /posts/:id/comments/:commentId page:
-
-        - I can click a "Delete" button to remove the comment.
-
+    - When I click on a Post Card to view the Post Detail page and see my comment:
+    
+        - I can see the full content of my comment, along with EDIT and DELETE buttons if I am the author.
+        - I can click the "DELETE" button to open a modal confirming the deletion of my comment.
+        - I can confirm the deletion to remove the comment.
         - So that I can manage and clean up my comments.
 
 ## Communities
