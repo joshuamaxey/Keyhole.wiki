@@ -92,7 +92,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 > Note that the only parameters required for signup and login are username and password. Username is generated automatically, so password is the only parameter that the user is actually required to enter.
 
-<img width="402" alt="image" src="https://github.com/user-attachments/assets/37f67587-d155-43a8-805d-66ffbd163c0b" />
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/37f67587-d155-43a8-805d-66ffbd163c0b" />
 
 ### Create a Comment or Community (modals)
 
