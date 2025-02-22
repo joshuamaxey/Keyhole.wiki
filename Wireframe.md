@@ -2,7 +2,7 @@
 
 These wireframes provide an overview of the structure and layout of Keyhole's frontend pages and components. Our goal is to create a clear and intuitive user experience by designing a minimalist interface that is easy to navigate and interact with. This documentation will guide you through the different sections, highlighting key functionalities. 
 
-### Homepage
+## Homepage
 
 * Main Feed
 * Communities
@@ -54,7 +54,7 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 The Keyhole homepage is designed to provide a consistent and intuitive user experience, allowing users to easily navigate between posts, communities, and profile details without leaving the main page. The single-page application approach enhances performance and ensures seamless interactions.
 
 
-### Post Detail
+## Post Detail
 
 * Post Detail
 * Communities
@@ -62,7 +62,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/7d71abcb-f04e-4043-bc50-28a3f47bd1dc" />
 
-### Community Detail
+## Community Detail
 
 > Note that clicking the 'view' button on one of the community cards will apply a community filter to the feed, but will not navigate to that community's detail page. While on a certain 'community view' a user will still see their feed, including the Create Post Card, but their feed will only show posts from that community and any posts that they create will be posted to that community. To view a Community Detail Page (like below), a user can click the Community Card itself.
 
