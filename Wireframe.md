@@ -56,6 +56,8 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ## Post Detail
 
+> Clicking on a Post Card will shift the feed to show the Post Detail page. The Post Detail page shows a full view of the content of the post as well as the number of likes and comments. The post's comments will show beneath the post. If the post belongs to the current user, EDIT and DELETE buttons will also be visible.
+
 * Post Detail
 * Communities
 * Profile
