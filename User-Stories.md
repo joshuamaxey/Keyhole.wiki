@@ -12,7 +12,6 @@ User stories are concise, user-focused descriptions of functionality that captur
 
         - I would like to be able to enter my preferred password on a clearly laid out form.
         - I would like the website to automatically generate a unique username for me.
-        - I would like the option to provide an email and/or name, but it is not required.
 
         - I would like the website to log me in upon successful completion of the sign-up form.
 
@@ -197,14 +196,14 @@ User stories are concise, user-focused descriptions of functionality that captur
 
         - So that I can ensure the community remains a safe and welcoming space.
 
-### Follow and Unfollow Communities
+### Join and Leave Communities
 
-- As a logged-in user, I want to be able to follow and unfollow communities.
+- As a logged-in user, I want to be able to join and Leave communities.
 
     - When I'm on a community page:
 
-        - I can click a "Follow" button to follow the community.
-        - I can click an "Unfollow" button to unfollow the community.
+        - I can click a "Join" button to join the community.
+        - I can click an "Leave" button to leave the community.
 
         - So that I can stay updated on content from my favorite communities.
 
