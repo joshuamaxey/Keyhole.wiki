@@ -254,6 +254,68 @@ Retrieves a list of all posts.
     }
     ```
 
+### Get Post by ID
+
+**Description**: Retrieves a specific post by its ID.
+
+**Method**: `GET`
+
+**Route**: `/api/posts/:post_id`
+
+**Request Headers**:
+  - `Content-Type`: `application/json`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "post": {
+    "id": 1,
+    "user_id": 5,
+    "community_id": 2,
+    "content": "This is a sample post",
+    "created_at": "2025-02-18T12:34:56Z",
+    "updated_at": "2025-02-18T12:34:56Z"
+  }
+}
+```
+
+### Get Posts by Community ID
+
+**Description**: Retrieves posts for a specific community.
+
+**Method**: `GET`
+
+**Route**: `/api/communities/:community_id/posts`
+
+**Request Headers**:
+  - `Content-Type`: `application/json`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "posts": [
+    {
+      "id": 1,
+      "user_id": 5,
+      "community_id": 2,
+      "content": "This is a post in community 2",
+      "created_at": "2025-02-18T12:34:56Z",
+      "updated_at": "2025-02-18T12:34:56Z"
+    }
+  ]
+}
+```
+
 ### Create a Post
 
 Creates a new post.
