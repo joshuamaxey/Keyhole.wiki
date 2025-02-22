@@ -149,55 +149,49 @@ Absolutely, let's update the User Stories to reflect the changes you've describe
 
 - As a logged-in user, I want to be able to create new communities.
 
-    - When I'm on the /new-community page:
+    - When I click the "Create Community" button on the Keyhole dropdown menu:
 
-        - I can enter the community details (name, description).
-
+        - I can open a modal where I can enter the community details (name, description).
         - I can submit the form to create the community.
-
         - So that I can build a space for like-minded users to share content.
 
 ### Join and Leave Communities
 
 - As a logged-in user, I want to be able to join and leave communities.
 
-    - When I'm on a community page:
+    - In the Communities component:
 
-        - I can click a "Join" button to become a member of the community.
-        - I can click a "Leave" button to leave the community.
-
+        - I can see a list of communities with a "JOIN" button on each Community Card.
+        - I can click the "JOIN" button to become a member of the community.
+        - I can click the "LEAVE" button to leave the community.
         - So that I can manage my community memberships.
 
 ### View Community Posts
 
 - As a user, I want to be able to view all posts within a community.
 
-    - When I'm on a community page:
+    - When I click the "VIEW" button on a Community Card in the Communities component:
 
-        - I can see a list of all posts with details like title, content, and author.
-
+        - The feed will be filtered to show only posts from that community, while still displaying the general feed layout.
+        - The community name will be displayed in the navbar at the top of the feed, replacing "Keyhole," with an "x" button to exit the community view.
         - So that I can browse and read posts related to the community.
+
+    - When I click on a Community Card in the Communities component:
+     
+        - The feed will shift to show the Community Detail page
+        - On the Community Detail page, I can see the full description of the community and all of the posts in that community
 
 ### Manage Communities
 
 - As a community creator, I want to be able to manage and moderate my community.
 
-    - When I'm on my community page:
+    - When I click on the Community Card to view the Community Detail page:
 
-        - I can remove posts and ban users.
-
+        - I can see the full description of the community, along with a list of all posts in that community.
+        - If I am the owner, I can see EDIT and DELETE buttons on the Community Detail card.
+        - I can click the "EDIT" button to open a modal where I can modify the community's name and description.
+        - I can click the "DELETE" button to open a modal confirming the deletion of the community.
         - So that I can ensure the community remains a safe and welcoming space.
-
-### Join and Leave Communities
-
-- As a logged-in user, I want to be able to join and Leave communities.
-
-    - When I'm on a community page:
-
-        - I can click a "Join" button to join the community.
-        - I can click an "Leave" button to leave the community.
-
-        - So that I can stay updated on content from my favorite communities.
 
 ## Likes
 
