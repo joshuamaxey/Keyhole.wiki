@@ -43,8 +43,8 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 
 ### Navigation:
 - **Nav Bar**:
-  - **Community Name**: Displays the name of the selected community in the community view.
-  - **Keyhole Logo**: Displays "Keyhole" in the general feed.
+  - **Community Name**: If a community view has been selected, that community's name is shown on the Nav
+  - **Keyhole Logo**: Displays "Keyhole" over the general feed if no community view has been selected.
   - **Exit Community View**: An 'x' button at the top left corner of the nav exits the community view and returns to the general feed.
   - **Dropdown Menu**:
     - **Not Logged In**: Options to log in or sign up.
