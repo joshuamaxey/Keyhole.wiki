@@ -2,63 +2,57 @@
 
 User stories are concise, user-focused descriptions of functionality that capture the needs and goals of end-users. They articulate specific requirements from the perspective of the user and dive into the details of each feature, helping us to ensure that development is driven by user needs and priorities.
 
+Absolutely, let's update the User Stories to reflect the changes you've described. We'll focus on using modals for signing up, logging in, and the demo user functionality, as well as ensuring the logout process is clear.
+
 ## Users
 
 ### Sign Up
 
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
-    - When I'm on the /signup page:
-
-        - I would like to be able to enter my preferred password on a clearly laid out form.
+    - When I click on the Sign Up button in the Keyhole dropdown menu:
+    
+        - I would like to see a modal where I can enter my preferred password and a bio.
         - I would like the website to automatically generate a unique username for me.
-
         - I would like the website to log me in upon successful completion of the sign-up form.
-
         - So that I can seamlessly access the site's functionality.
 
     - When I enter invalid data on the sign-up form:
-
+    
         - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-
         - So that I can try again without needing to refill forms I entered valid data into.
 
 ### Log In
 
 - As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 
-    - When I'm on the /login page:
-
-        - I would like to be able to enter my username and password on a clearly laid out form.
-
+    - When I click on the Log In button in the Keyhole dropdown menu:
+    
+        - I would like to see a modal where I can enter my username and password.
         - I would like the website to log me in upon successful completion of the log-in form.
-
         - So that I can seamlessly access the site's functionality.
 
     - When I enter invalid data on the log-in form:
-
+    
         - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-
         - So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
 
-- As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+- As an unregistered and unauthorized user, I would like an easy-to-find and clear button in the Keyhole dropdown menu to allow me to visit the site as a guest without signing up or logging in.
 
-    - When I'm on either the /signup or /login pages:
-
-        - I can click on a Demo User button to log me in and allow me access as a normal user.
-
+    - When I click on the Log in as Demo button in the Keyhole dropdown menu:
+    
+        - I can log in and access the site as a normal user.
         - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 
-- As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
+- As a logged-in user, I want to log out via an easy-to-find log out button in the navigation bar.
 
     - While on any page of the site:
-
-        - I can log out of my account and be redirected to a home or login page.
-
+    
+        - I can log out of my account by clicking the Log Out button in the Keyhole dropdown menu and be redirected to the home page.
         - So that I can easily log out to keep my information secure.
 
 ## Posts
