@@ -28,3 +28,10 @@ These wireframes provide an overview of the structure and layout of Keyhole's fr
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/643dc077-7241-4085-af0a-e7b8d2f884da" />
 
+### Profile Detail
+
+* Profile Detail
+* Communities
+* Profile
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/6d620f89-7a5d-47dc-b1d9-f49b7235b1e9" />
