@@ -61,44 +61,44 @@ Absolutely, let's update the User Stories to reflect the changes you've describe
 
 - As a logged-in user, I want to be able to create a new post.
 
-    - When I'm on the /new-post page:
+    - When I'm on the homepage:
 
-        - I can enter the post details (title, content, community).
-
-        - I can submit the form to create the post.
-
+        - I can enter the post content in the Create Post card at the top of the feed.
+        - If I'm currently viewing a specific community, my post will be posted to that community; otherwise, it will be posted to the general Keyhole feed.
+        - I can click the "Post" button to submit my post.
         - So that I can share my content with other users.
 
 ### View Posts
 
 - As a user, I want to be able to view all posts.
 
-    - When I'm on the /posts page:
+    - When I'm on the homepage:
 
-        - I can see a list of all posts with details like title, content, and community.
-
+        - I can see a list of posts from various communities, with posts from communities I belong to shown at the top.
+        - I can click on a community VIEW to filter the posts in my feed by a certain community.
+        - I can click on a Post Card to shift the feed to display the Post Detail page, displaying the full content of the post and comments.
         - So that I can browse and read posts created by other users.
 
 ### Update Posts
 
 - As a logged-in user, I want to be able to update my posts.
 
-    - When I'm on the /posts/:id/edit page:
+    - When I click on a Post Card to view the Post Detail page:
 
-        - I can modify the details of my post (title, content, community).
-
+        - I can see the full content of my post, along with EDIT and DELETE buttons if I am the owner.
+        - I can click the "EDIT" button to open a modal where I can modify the content of my post.
         - I can submit the form to save the changes.
-
         - So that I can correct any mistakes or update the post as needed.
 
 ### Delete Posts
 
 - As a logged-in user, I want to be able to delete my posts.
 
-    - When I'm on the /posts or /posts/:id page:
+    - When I click on a Post Card to view the Post Detail page:
 
-        - I can click a "Delete" button to remove the post.
-
+        - I can see the full content of my post, along with EDIT and DELETE buttons if I am the owner.
+        - I can click the "DELETE" button to open a modal confirming the deletion of my post.
+        - I can confirm the deletion to remove the post.
         - So that I can manage and clean up my posts.
 
 ## Comments
