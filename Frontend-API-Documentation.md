@@ -512,3 +512,163 @@ This section covers the routes used in the application for managing user informa
   "message": "User not found"
 }
 ```
+
+## Posts
+
+This section covers the routes used in the application for creating, viewing, updating, and deleting posts. These routes allow users to interact with posts, including creating new posts, viewing existing posts, updating posts, and deleting posts.
+
+### Get All Posts
+
+**Description**: Retrieves a list of all posts.
+
+**Method**: `GET`
+
+**Route**: `/api/posts`
+
+**Request Headers**:
+  - `Content-Type`: `application/json`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "posts": [
+    {
+      "id": 1,
+      "user_id": 5,
+      "community_id": 2,
+      "content": "This is a sample post",
+      "created_at": "2025-02-18T12:34:56Z",
+      "updated_at": "2025-02-18T12:34:56Z"
+    }
+  ]
+}
+```
+
+### Create a Post
+
+**Description**: Creates a new post.
+
+**Method**: `POST`
+
+**Route**: `/api/posts`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "community_id": 2,
+  "content": "This is my new post"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `201`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 10,
+  "user_id": 5,
+  "community_id": 2,
+  "content": "This is my new post",
+  "created_at": "2025-02-18T12:34:56Z",
+  "updated_at": "2025-02-18T12:34:56Z"
+}
+```
+
+### View Post
+
+**Description**: Retrieves a specific post by ID.
+
+**Method**: `GET`
+
+**Route**: `/api/posts/:post_id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "post": {
+    "id": 1,
+    "user_id": 5,
+    "community_id": 2,
+    "content": "This is a sample post",
+    "created_at": "2025-02-18T12:34:56Z",
+    "updated_at": "2025-02-18T12:34:56Z"
+  }
+}
+```
+
+### Update Post
+
+**Description**: Updates an existing post.
+
+**Method**: `PUT`
+
+**Route**: `/api/posts/:post_id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "content": "This is my updated post"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "id": 10,
+  "user_id": 5,
+  "community_id": 2,
+  "content": "This is my updated post",
+  "created_at": "2025-02-18T12:34:56Z",
+  "updated_at": "2025-02-18T13:00:00Z"
+}
+```
+
+### Delete Post
+
+**Description**: Deletes a specific post by ID.
+
+**Method**: `DELETE`
+
+**Route**: `/api/posts/:post_id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Successful Response**:
+- **Status Code**: `204`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**: none
