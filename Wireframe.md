@@ -101,3 +101,8 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 ### Edit Post, Comment, Community, or Profile (bio)
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/e4aa0265-3252-4b5e-ac27-28e29f18927a" />
+
+### Delete Post, Comment, or Community
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/83333c36-5c5d-4c25-b495-cb7ef3e8853d" />
+
