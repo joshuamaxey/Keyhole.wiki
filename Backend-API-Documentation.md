@@ -837,7 +837,71 @@ Allows an authenticated user to leave a community.
     }
     ```  
 
-## **LIKE ROUTES**  
+## **LIKE ROUTES** 
+
+### **Get Number of Likes for a Post**
+
+**Description**: Retrieves the number of likes for a specific post.
+
+**Method**: `GET`
+
+**Route**: `/api/posts/:post_id/likes_count`
+
+**Request Headers**: None
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "likes_count": 12
+}
+```
+
+**Error Response**:
+- **Status Code**: `404` (Post not found)
+- **Body**:
+
+```json
+{
+  "message": "Post not found"
+}
+```
+
+### **Get Number of Likes for a Comment**
+
+**Description**: Retrieves the number of likes for a specific comment.
+
+**Method**: `GET`
+
+**Route**: `/api/comments/:comment_id/likes_count`
+
+**Request Headers**: None
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "likes_count": 5
+}
+```
+
+**Error Response**:
+- **Status Code**: `404` (Comment not found)
+- **Body**:
+
+```json
+{
+  "message": "Comment not found"
+}
+```
 
 ### **Like a Post**  
 Allows an authenticated user to like a post.  
