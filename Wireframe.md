@@ -74,7 +74,9 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/643dc077-7241-4085-af0a-e7b8d2f884da" />
 
-### Profile Detail
+## Profile Detail
+
+> When a user clicks on their own Profile Card or the Profile Icon of another user, the feed will shift to display the Profile Detail page. This view shows the user's full bio, profile icon, name, and statistics (followers and following count). If the profile belongs to the current user, an EDIT button will be available to allow them to modify their bio. Below the Profile Detail card, a list of the selected user's posts will be displayed.
 
 * Profile Detail
 * Communities
