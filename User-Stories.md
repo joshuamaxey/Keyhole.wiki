@@ -220,19 +220,19 @@ Absolutely, let's update the User Stories to reflect the changes you've describe
 
 - As a logged-in user, I want to be able to view who I follow and who follows me.
 
-    - When I'm on the /profile page:
-
-        - I can see a list of users I follow and users who follow me.
-
+    - When I'm on the Profile component and click on the "Following" or "Followers" button:
+    
+        - I can view a modal that shows a list of users I follow or a list of users who follow me.
         - So that I can manage my connections.
 
 ### Follow and Unfollow Users
 
 - As a logged-in user, I want to be able to follow and unfollow other users.
 
-    - When I'm on a user's profile page:
-
-        - I can click a "Follow" button to follow the user.
-        - I can click an "Unfollow" button to unfollow the user.
-
+    - When I click on another user's Icon (the circle with the initials of their username):
+    
+        - The feed will shift to show that user's Profile Detail page.
+        - I can see the Profile Detail card for that user.
+        - If it is my own profile (Current User), an edit button will be present.
+        - If it is another user's profile, a follow button will be present that I can use to follow or unfollow the user.
         - So that I can stay updated on content from users I like.
