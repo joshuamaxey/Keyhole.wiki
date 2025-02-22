@@ -10,6 +10,50 @@ These wireframes provide an overview of the structure and layout of Keyhole's fr
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/17da3407-f741-4262-a0a9-81322f7f25e8" />
 
+### Keyhole Homepage Functionality
+
+**Overview:**
+Keyhole is designed to be a truly 'single-page' application, ensuring a seamless and user-friendly experience. The Homepage includes three primary components: the Feed, Communities, and Profile. These components work together to provide users with easy access to posts, communities, and their own profile information.
+
+### Components:
+
+#### 1. Feed:
+- **Purpose**: Displays posts from Keyhole users.
+- **Default Behavior**: Posts from communities the user belongs to are shown at the top of the feed, followed by other posts.
+- **Interactions**:
+  - **LIKE and COMMENT Buttons**: Users can like or comment on any post in the feed.
+  - **Post Card**: Clicking on a Post Card changes the feed to display that Post Detail Page.
+  - **Community 'VIEW' Button**: Clicking this filters the feed to show posts belonging to that community only.
+
+#### 2. Communities:
+- **Purpose**: Shows a list of Keyhole communities.
+- **Default Behavior**: Communities the user belongs to are shown at the top of the list for easier access.
+- **Interactions**:
+  - **VIEW Button**: Filters the feed by the selected community.
+  - **Community Card**: Clicking on the card itself changes the feed to show that community's detail page.
+  - **JOIN Button**: Users can join or leave a community.
+
+#### 3. Profile:
+- **Purpose**: Displays the current user's information.
+- **Content**:
+  - **Icon and Name**: Shows the user's profile icon and name.
+  - **Bio Preview**: A brief preview of the user's bio.
+  - **Statistics**: Displays follower and following counts.
+  - **Edit Button**: Allows the user to edit their bio.
+
+### Navigation:
+- **Nav Bar**:
+  - **Community Name**: Displays the name of the selected community in the community view.
+  - **Keyhole Logo**: Displays "Keyhole" in the general feed.
+  - **Exit Community View**: An 'x' button at the top left corner of the nav exits the community view and returns to the general feed.
+  - **Dropdown Menu**:
+    - **Not Logged In**: Options to log in or sign up.
+    - **Logged In**: Options to log out or create a community.
+
+### Summary:
+The Keyhole homepage is designed to provide a consistent and intuitive user experience, allowing users to easily navigate between posts, communities, and profile details without leaving the main page. The single-page application approach enhances performance and ensures seamless interactions.
+
+
 ### Post Detail
 
 * Post Detail
