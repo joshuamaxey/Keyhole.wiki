@@ -17,3 +17,14 @@ These wireframes provide an overview of the structure and layout of Keyhole's fr
 * Profile
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/7d71abcb-f04e-4043-bc50-28a3f47bd1dc" />
+
+### Community Detail
+
+> Note that clicking the 'view' button on one of the community cards will apply a community filter to the feed, but will not navigate to that community's detail page. While on a certain 'community view' a user will still see their feed, including the Create Post Card, but their feed will only show posts from that community and any posts that they create will be posted to that community. To view a Community Detail Page (like below), a user can click the Community Card itself.
+
+* Community Detail
+* Communities
+* Profile
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/643dc077-7241-4085-af0a-e7b8d2f884da" />
+
