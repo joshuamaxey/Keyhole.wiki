@@ -2,6 +2,50 @@
 
 The Keyhole frontend API is designed to facilitate interactions between the client-side application and the backend server. It covers various functionalities including user authentication, data fetching and manipulation, and navigation.
 
+## Overview (TEMP)
+
+Authentication:
+
+Routes for Sign Up, Log In, Log Out, and session management.
+
+Examples of requests and responses.
+
+User Management:
+
+Routes for getting user information, updating profile (bio), and managing followers.
+
+Examples of requests and responses.
+
+Posts:
+
+Routes for creating, viewing, updating, and deleting posts.
+
+Examples of requests and responses.
+
+Comments:
+
+Routes for creating, viewing, updating, and deleting comments.
+
+Examples of requests and responses.
+
+Communities:
+
+Routes for creating, viewing, updating, and managing communities.
+
+Examples of requests and responses.
+
+Likes:
+
+Routes for liking and unliking posts, and viewing likes on posts.
+
+Examples of requests and responses.
+
+Follows:
+
+Routes for following and unfollowing users, and viewing followers and following.
+
+Examples of requests and responses.
+
 ## Authentication 
 
 These authentication routes handle user registration (Sign Up), logging in, logging out, and session management. The frontend communicates with the backend API to handle these authentication tasks. Each authentication route includes information about the method, endpoint, request headers, request body, and possible responses. 
