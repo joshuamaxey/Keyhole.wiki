@@ -618,6 +618,39 @@ This section covers the routes used in the application for creating, viewing, up
 }
 ```
 
+### View Posts in a Community
+
+**Description**: Retrieves posts for a specific community by community ID.
+
+**Method**: `GET`
+
+**Route**: `/api/communities/:community_id/posts`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "posts": [
+    {
+      "id": 1,
+      "user_id": 5,
+      "community_id": 2,
+      "content": "This is a post in community 2",
+      "created_at": "2025-02-18T12:34:56Z",
+      "updated_at": "2025-02-18T12:34:56Z"
+    }
+  ]
+}
+```
+
 ### Update Post
 
 **Description**: Updates an existing post.
