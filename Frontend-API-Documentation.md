@@ -249,7 +249,7 @@ This section covers the routes used in the application for managing user informa
 **Route**: `/api/users/:id`
 
 **Request Headers**:
-  - `Authorization`: `Bearer <token>`
+  - None
 
 **Successful Response**:
 - **Status Code**: `200`
@@ -368,7 +368,7 @@ This section covers the routes used in the application for managing user informa
 **Route**: `/api/users/:id/followers`
 
 **Request Headers**:
-  - `Authorization`: `Bearer <token>`
+  - None
 
 **Successful Response**:
 - **Status Code**: `200`
@@ -412,7 +412,7 @@ This section covers the routes used in the application for managing user informa
 **Route**: `/api/users/:id/following`
 
 **Request Headers**:
-  - `Authorization`: `Bearer <token>`
+  - None
 
 **Successful Response**:
 - **Status Code**: `200`
