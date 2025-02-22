@@ -233,3 +233,282 @@ These authentication routes handle user registration (Sign Up), logging in, logg
   "message": "Unauthorized"
 }
 ```
+
+## User Management
+
+### Overview
+
+This section covers the routes used in the application for managing user information, including getting user details and updating profiles.
+
+### Get User Information
+
+**Description**: Retrieves the information of a specific user.
+
+**Method**: `GET`
+
+**Route**: `/api/users/:id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "user": {
+    "id": 1,
+    "username": "generated_username",
+    "bio": "This is my bio",
+    "followers": [
+      {
+        "id": 2,
+        "username": "follower1",
+        "bio": "Follower 1 bio"
+      },
+      {
+        "id": 3,
+        "username": "follower2",
+        "bio": "Follower 2 bio"
+      }
+    ],
+    "following": [
+      {
+        "id": 4,
+        "username": "following1",
+        "bio": "Following 1 bio"
+      },
+      {
+        "id": 5,
+        "username": "following2",
+        "bio": "Following 2 bio"
+      }
+    ]
+  }
+}
+```
+
+**Error Responses**:
+- **Status Code**: `404` (User not found)
+- **Body**:
+
+```json
+{
+  "message": "User not found"
+}
+```
+
+### Update User Profile
+
+**Description**: Updates the profile information of the current user.
+
+**Method**: `PUT`
+
+**Route**: `/api/users/:id`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "bio": "This is my updated bio"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "user": {
+    "id": 1,
+    "username": "generated_username",
+    "bio": "This is my updated bio"
+  }
+}
+```
+
+**Error Responses**:
+- **Status Code**: `400` (Validation errors)
+- **Body**:
+
+```json
+{
+  "message": "Bad Request",
+  "errors": {
+    "bio": "Bio must be within 150 characters"
+  }
+}
+```
+
+- **Status Code**: `401` (Unauthorized)
+- **Body**:
+
+```json
+{
+  "message": "Unauthorized"
+}
+```
+
+### Fetch Followers
+
+**Description**: Retrieves a list of followers for a specific user.
+
+**Method**: `GET`
+
+**Route**: `/api/users/:id/followers`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "followers": [
+    {
+      "id": 2,
+      "username": "follower1",
+      "bio": "Follower 1 bio"
+    },
+    {
+      "id": 3,
+      "username": "follower2",
+      "bio": "Follower 2 bio"
+    }
+  ]
+}
+```
+
+**Error Responses**:
+- **Status Code**: `404` (User not found)
+- **Body**:
+
+```json
+{
+  "message": "User not found"
+}
+```
+
+### Fetch Following
+
+**Description**: Retrieves a list of users that the specified user is following.
+
+**Method**: `GET`
+
+**Route**: `/api/users/:id/following`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "following": [
+    {
+      "id": 4,
+      "username": "following1",
+      "bio": "Following 1 bio"
+    },
+    {
+      "id": 5,
+      "username": "following2",
+      "bio": "Following 2 bio"
+    }
+  ]
+}
+```
+
+**Error Responses**:
+- **Status Code**: `404` (User not found)
+- **Body**:
+
+```json
+{
+  "message": "User not found"
+}
+```
+
+### Follow User
+
+**Description**: Follows a specific user.
+
+**Method**: `POST`
+
+**Route**: `/api/users/:id/follow`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "User followed successfully"
+}
+```
+
+**Error Responses**:
+- **Status Code**: `404` (User not found)
+- **Body**:
+
+```json
+{
+  "message": "User not found"
+}
+```
+
+### Unfollow User
+
+**Description**: Unfollows a specific user.
+
+**Method**: `POST`
+
+**Route**: `/api/users/:id/unfollow`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "User unfollowed successfully"
+}
+```
+
+**Error Responses**:
+- **Status Code**: `404` (User not found)
+- **Body**:
+
+```json
+{
+  "message": "User not found"
+}
+```
