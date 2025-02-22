@@ -558,7 +558,6 @@ This section covers the routes used in the application for creating, viewing, up
 **Route**: `/api/posts`
 
 **Request Headers**:
-  - `Authorization`: `Bearer <token>`
   - `Content-Type`: `application/json`
 
 **Request Body**:
@@ -596,7 +595,6 @@ This section covers the routes used in the application for creating, viewing, up
 **Route**: `/api/posts/:post_id`
 
 **Request Headers**:
-  - `Authorization`: `Bearer <token>`
   - `Content-Type`: `application/json`
 
 **Successful Response**:
@@ -627,7 +625,6 @@ This section covers the routes used in the application for creating, viewing, up
 **Route**: `/api/communities/:community_id/posts`
 
 **Request Headers**:
-  - `Authorization`: `Bearer <token>`
   - `Content-Type`: `application/json`
 
 **Successful Response**:
