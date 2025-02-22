@@ -98,3 +98,6 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/1ad4fb73-0c4e-4ab2-8cc2-c39a7630ffd4" />
 
+### Edit Post, Comment, Community, or Profile (bio)
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/e4aa0265-3252-4b5e-ac27-28e29f18927a" />
