@@ -13,7 +13,7 @@ The Feature List provides an overview of the key functionalities and capabilitie
 ## Posts
 
 * Users should be able to view all posts
-* Users should be able to create 
+* Users should be able to create posts
 * Users should be able to update their posts
 * Users should be able to delete their posts
 
@@ -27,10 +27,9 @@ The Feature List provides an overview of the key functionalities and capabilitie
 ## Communities
 
 * Users should be able to create communities
+* Users should be able to edit and delete communities that they created
 * Users should be able to join and leave communities
 * Users should be able to view posts within a community
-* Community creators should be able to manage and moderate their communities (e.g., remove posts, ban users)
-* Users should be able to follow and unfollow communities
 
 ## Likes
 
