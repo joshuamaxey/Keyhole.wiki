@@ -208,6 +208,33 @@ Creates a new user, logs them in as the current user, and returns the current us
     }
     ```
 
+### Log Out a User
+
+**Description**: Logs out the current user and terminates their session.
+
+**Method**: `DELETE`
+
+**Route**: `/api/session/logout`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `204`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**: none
+
+**Error Responses**:
+- **Status Code**: `401` (Unauthorized if the user is not logged in)
+- **Body**:
+
+```json
+{
+  "message": "Unauthorized"
+}
+```
+
 ### Update Profile (Bio)
 
 Updates the bio of the current user.
