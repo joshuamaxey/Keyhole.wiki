@@ -1,3 +1,199 @@
 ## Introduction
 
 The Keyhole frontend API is designed to facilitate interactions between the client-side application and the backend server. It covers various functionalities including user authentication, data fetching and manipulation, and navigation.
+
+## Authentication 
+
+These authentication routes handle user registration (Sign Up), logging in, logging out, and session management. The frontend communicates with the backend API to perform these authentication tasks. Each authentication route includes information about the method, endpoint, request headers, request body, and possible responses. 
+
+Absolutely! Here is the updated version of the Frontend API Docs for the Authentication section, including the change for generating the username on the frontend:
+
+## Authentication
+
+### Overview
+
+This section covers the authentication routes used in the application, including Sign Up, Log In, Log Out, and session management. The frontend interacts with the backend API to handle user authentication and session management.
+
+### Sign Up
+
+**Description**: Creates a new user, logs them in, and returns the user's information.
+
+**Method**: `POST`
+
+**Route**: `/api/session/signup`
+
+**Request Headers**:
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "username": "generated_username",
+  "password": "securepassword",
+  "bio": "This is my bio"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `201`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "user": {
+    "id": 1,
+    "username": "generated_username",
+    "bio": "This is my bio"
+  }
+}
+```
+
+**Error Responses**:
+- **Status Code**: `500` (User already exists)
+- **Body**:
+
+```json
+{
+  "message": "User already exists",
+  "errors": {
+    "username": "User with that username already exists"
+  }
+}
+```
+
+- **Status Code**: `400` (Validation errors)
+- **Body**:
+
+```json
+{
+  "message": "Bad Request",
+  "errors": {
+    "username": "Username is required",
+    "password": "Password greater than four characters is required",
+    "bio": "Bio must be within 150 characters"
+  }
+}
+```
+
+### Log In
+
+**Description**: Logs in a user with valid credentials and returns the user's information.
+
+**Method**: `POST`
+
+**Route**: `/api/session/login`
+
+**Request Headers**:
+  - `Content-Type`: `application/json`
+
+**Request Body**:
+
+```json
+{
+  "username": "generated_username",
+  "password": "securepassword"
+}
+```
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "user": {
+    "id": 1,
+    "username": "generated_username",
+    "bio": "This is my bio"
+  }
+}
+```
+
+**Error Responses**:
+- **Status Code**: `401` (Invalid credentials)
+- **Body**:
+
+```json
+{
+  "message": "Invalid credentials"
+}
+```
+
+- **Status Code**: `400` (Validation errors)
+- **Body**:
+
+```json
+{
+  "message": "Bad Request",
+  "errors": {
+    "username": "Username is required",
+    "password": "Password is required"
+  }
+}
+```
+
+### Log Out
+
+**Description**: Logs out the current user.
+
+**Method**: `DELETE`
+
+**Route**: `/api/session/logout`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `204` (No Content)
+
+**Error Responses**:
+- **Status Code**: `401` (Unauthorized)
+- **Body**:
+
+```json
+{
+  "message": "Unauthorized"
+}
+```
+
+### Session Management
+
+**Description**: Retrieves the current user's session information.
+
+**Method**: `GET`
+
+**Route**: `/api/session/current`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "user": {
+    "id": 1,
+    "username": "generated_username",
+    "bio": "This is my bio"
+  }
+}
+```
+
+**Error Responses**:
+- **Status Code**: `401` (Unauthorized)
+- **Body**:
+
+```json
+{
+  "message": "Unauthorized"
+}
+```
