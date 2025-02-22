@@ -199,21 +199,19 @@ Absolutely, let's update the User Stories to reflect the changes you've describe
 
 - As a user, I want to be able to view the likes on a post.
 
-    - When I'm on the /posts/:id page:
+    - When I click on a Post Card to view the Post Detail page:
 
-        - I can see the number of likes on the post.
-
+        - I can see the number of likes and comments on the post.
         - So that I can gauge the popularity of the post.
 
 ### Like and Unlike Posts
 
 - As a logged-in user, I want to be able to like and unlike posts.
 
-    - When I'm on the /posts/:id page:
+    - When I'm viewing a post in the feed, on the Post Detail page, or in a community view:
 
         - I can click a "Like" button to like the post.
         - I can click an "Unlike" button to unlike the post.
-
         - So that I can show my appreciation for content I enjoy.
 
 ## Follows
