@@ -83,3 +83,18 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 * Profile
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/6d620f89-7a5d-47dc-b1d9-f49b7235b1e9" />
+
+## Modals
+
+> Most of the create, edit, and delete functionalities within the Keyhole application are handled using modals. These functionalities include signing up and logging in, creating a comment or community, editing a post, comment, community, or the user's bio, and deleting a post, comment, or community. Creating posts is managed by the Create Post card on the main feed, so there is no modal for post creation. Logging out is handled with a single click of the LOG OUT button, so there is no modal involved.
+
+### Login and Signup (modals)
+
+> Note that the only parameters required for signup and login are username and password. Username is generated automatically, so password is the only parameter that the user is actually required to enter.
+
+<img width="402" alt="image" src="https://github.com/user-attachments/assets/37f67587-d155-43a8-805d-66ffbd163c0b" />
+
+### Create a Comment or Community (modals)
+
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/1ad4fb73-0c4e-4ab2-8cc2-c39a7630ffd4" />
+
