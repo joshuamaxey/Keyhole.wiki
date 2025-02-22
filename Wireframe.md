@@ -4,29 +4,9 @@ These wireframes provide an overview of the structure and layout of Keyhole's fr
 
 ### Homepage
 
+* Main Feed
+* Communities
+* Profile
+
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/17da3407-f741-4262-a0a9-81322f7f25e8" />
 
-#### Homepage Components
-
-##### Profile Section (Top Left)
-* Avatar
-* Current User's Name
-* Bio Preview
-* Statistics
-* Edit Button
-
-##### Community Section (Bottom Left)
-* Community Cards
-* Title
-* Description
-* Member Count
-* View and Join buttons
-
-##### Main Feed Section (Center)
-* Nav
-* Create Post Card
-* Post Cards
-    * Avatar
-    * User's Name
-    * Post Content
-    * Like and Comment Buttons
