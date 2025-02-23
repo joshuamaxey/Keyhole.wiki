@@ -30,7 +30,8 @@ const initialState = {
     posts: {},
     comments: {},
     communities: {},
-    likes: {},
+    postLikes: {},
+    commentLikes: {},
     follows: {},
     communityMembers: {},
   },
@@ -69,6 +70,8 @@ const state = {
         content: "This is a post",
         createdAt: "2025-02-19T12:00:00Z",
         updatedAt: "2025-02-19T12:00:00Z",
+        postLikes: 12, // Including postLikes count directly in the post object for convenience
+        commentCount: 5 // Including commentCount directly in the post object for convenience
       },
     },
     comments: {
@@ -79,6 +82,7 @@ const state = {
         content: "This was a great post!",
         createdAt: "2025-02-19T13:00:00",
         updatedAt: "2025-02-19T13:10:00",
+        commentLikes: 5 // Including commentLikes count directly in the comment object for convenience
       },
     },
     communities: {
@@ -92,8 +96,11 @@ const state = {
         members: [1, 2],
       },
     },
-    likes: {
+    postLikes: {
       1: { id: 1, postId: 1, userId: 1, createdAt: "2025-02-19T12:15:00Z" },
+    },
+    commentLikes: {
+      1: { id: 1, commentId: 1, userId: 2, createdAt: "2025-02-19T12:25:00Z" },
     },
     follows: {
       1: { id: 1, followerId: 1, followedId: 2, createdAt: "2025-02-19T12:20:00Z" },
