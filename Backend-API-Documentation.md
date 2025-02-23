@@ -836,7 +836,7 @@ Allows an authenticated user to leave a community.
       "message": "You are not a member of this community"
     }
     ```  
-## Likes Routes
+## **LIKES ROUTES**
 
 ### Like a Post
 
