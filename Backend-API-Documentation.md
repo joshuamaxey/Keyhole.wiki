@@ -836,16 +836,151 @@ Allows an authenticated user to leave a community.
       "message": "You are not a member of this community"
     }
     ```  
+## Likes Routes
 
-## **LIKE ROUTES** 
+### Like a Post
 
-### **Get Number of Likes for a Post**
+**Description**: Allows an authenticated user to like a post.
+
+**Method**: `POST`
+
+**Route**: `/api/posts/:post_id/like`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "Post liked successfully",
+  "post_likes": 12
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Already Liked)
+- **Body**:
+
+```json
+{
+  "message": "You have already liked this post"
+}
+```
+
+### Unlike a Post
+
+**Description**: Allows an authenticated user to remove their like from a post.
+
+**Method**: `DELETE`
+
+**Route**: `/api/posts/:post_id/like`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "Post unliked successfully",
+  "post_likes": 11
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Not Liked Yet)
+- **Body**:
+
+```json
+{
+  "message": "You have not liked this post"
+}
+```
+
+### Like a Comment
+
+**Description**: Allows an authenticated user to like a comment.
+
+**Method**: `POST`
+
+**Route**: `/api/comments/:comment_id/like`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "Comment liked successfully",
+  "comment_likes": 5
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Already Liked)
+- **Body**:
+
+```json
+{
+  "message": "You have already liked this comment"
+}
+```
+
+### Unlike a Comment
+
+**Description**: Allows an authenticated user to remove their like from a comment.
+
+**Method**: `DELETE`
+
+**Route**: `/api/comments/:comment_id/like`
+
+**Request Headers**:
+  - `Authorization`: `Bearer <token>`
+
+**Successful Response**:
+- **Status Code**: `200`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "message": "Comment unliked successfully",
+  "comment_likes": 4
+}
+```
+
+**Error Response**:
+- **Status Code**: `400` (Not Liked Yet)
+- **Body**:
+
+```json
+{
+  "message": "You have not liked this comment"
+}
+```
+
+### Get Number of Likes for a Post
 
 **Description**: Retrieves the number of likes for a specific post.
 
 **Method**: `GET`
 
-**Route**: `/api/posts/:post_id/likes_count`
+**Route**: `/api/posts/:post_id/post_likes`
 
 **Request Headers**: None
 
@@ -857,7 +992,7 @@ Allows an authenticated user to leave a community.
 
 ```json
 {
-  "likes_count": 12
+  "post_likes": 12
 }
 ```
 
@@ -871,13 +1006,13 @@ Allows an authenticated user to leave a community.
 }
 ```
 
-### **Get Number of Likes for a Comment**
+### Get Number of Likes for a Comment
 
 **Description**: Retrieves the number of likes for a specific comment.
 
 **Method**: `GET`
 
-**Route**: `/api/comments/:comment_id/likes_count`
+**Route**: `/api/comments/:comment_id/comment_likes`
 
 **Request Headers**: None
 
@@ -889,7 +1024,7 @@ Allows an authenticated user to leave a community.
 
 ```json
 {
-  "likes_count": 5
+  "comment_likes": 5
 }
 ```
 
@@ -902,132 +1037,6 @@ Allows an authenticated user to leave a community.
   "message": "Comment not found"
 }
 ```
-
-### **Like a Post**  
-Allows an authenticated user to like a post.  
-
-- **Require Authentication**: ✅ Yes  
-- **Request**  
-  - **Method**: `POST`  
-  - **Route Path**: `/api/posts/:post_id/like`  
-  - **Body**: None  
-
-- **Successful Response**  
-  - **Status Code**: `200 OK`  
-  - **Headers**:  
-    - `Content-Type: application/json`  
-  - **Body**:  
-    ```json
-    {
-      "message": "Post liked successfully",
-      "likes_count": 12
-    }
-    ```  
-
-- **Error Response: Already Liked**  
-  - **Status Code**: `400 Bad Request`  
-  - **Body**:  
-    ```json
-    {
-      "message": "You have already liked this post"
-    }
-    ```  
-
----
-
-### **Unlike a Post**  
-Allows an authenticated user to remove their like from a post.  
-
-- **Require Authentication**: ✅ Yes  
-- **Request**  
-  - **Method**: `DELETE`  
-  - **Route Path**: `/api/posts/:post_id/like`  
-  - **Body**: None  
-
-- **Successful Response**  
-  - **Status Code**: `200 OK`  
-  - **Headers**:  
-    - `Content-Type: application/json`  
-  - **Body**:  
-    ```json
-    {
-      "message": "Post unliked successfully",
-      "likes_count": 11
-    }
-    ```  
-
-- **Error Response: Not Liked Yet**  
-  - **Status Code**: `400 Bad Request`  
-  - **Body**:  
-    ```json
-    {
-      "message": "You have not liked this post"
-    }
-    ```  
-
----
-
-### **Like a Comment**  
-Allows an authenticated user to like a comment.  
-
-- **Require Authentication**: ✅ Yes  
-- **Request**  
-  - **Method**: `POST`  
-  - **Route Path**: `/api/comments/:comment_id/like`  
-  - **Body**: None  
-
-- **Successful Response**  
-  - **Status Code**: `200 OK`  
-  - **Headers**:  
-    - `Content-Type: application/json`  
-  - **Body**:  
-    ```json
-    {
-      "message": "Comment liked successfully",
-      "likes_count": 5
-    }
-    ```  
-
-- **Error Response: Already Liked**  
-  - **Status Code**: `400 Bad Request`  
-  - **Body**:  
-    ```json
-    {
-      "message": "You have already liked this comment"
-    }
-    ```  
-
----
-
-### **Unlike a Comment**  
-Allows an authenticated user to remove their like from a comment.  
-
-- **Require Authentication**: ✅ Yes  
-- **Request**  
-  - **Method**: `DELETE`  
-  - **Route Path**: `/api/comments/:comment_id/like`  
-  - **Body**: None  
-
-- **Successful Response**  
-  - **Status Code**: `200 OK`  
-  - **Headers**:  
-    - `Content-Type: application/json`  
-  - **Body**:  
-    ```json
-    {
-      "message": "Comment unliked successfully",
-      "likes_count": 4
-    }
-    ```  
-
-- **Error Response: Not Liked Yet**  
-  - **Status Code**: `400 Bad Request`  
-  - **Body**:  
-    ```json
-    {
-      "message": "You have not liked this comment"
-    }
-    ```  
 
 ## **FOLLOW ROUTES**  
 
