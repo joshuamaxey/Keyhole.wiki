@@ -214,6 +214,27 @@ Absolutely, let's update the User Stories to reflect the changes you've describe
         - I can click an "Unlike" button to unlike the post.
         - So that I can show my appreciation for content I enjoy.
 
+### View Likes on Comments
+
+- As a user, I want to be able to view the likes on a comment.
+
+    - When I click on a Post Card to view the Post Detail page:
+
+        - I can see the comments on that post.
+        - I can see the number of likes on the comments.
+        - So that I can gauge the popularity of the comments.
+
+### Like and Unlike Comments
+
+- As a logged-in user, I want to be able to like and unlike comments.
+
+    - When I'm viewing a comment:
+
+        - I can click a "Like" button to like the comment.
+        - I can click an "Unlike" button to unlike the comment.
+        - So that I can show my appreciation for content I enjoy.
+
+
 ## Follows
 
 ### View Followers and Following
