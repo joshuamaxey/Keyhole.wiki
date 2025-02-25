@@ -29,9 +29,8 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 - **Purpose**: Shows a list of Keyhole communities.
 - **Default Behavior**: Communities the user belongs to are shown at the top of the list for easier access.
 - **Interactions**:
-  - **VIEW Button**: Filters the feed by the selected community.
-  - **Community Card**: Clicking on the card itself changes the feed to show that community's detail page.
-  - **JOIN Button**: Users can join or leave a community.
+  - **VIEW Button**: Shifts the feed to show the community's detail page.
+  - **JOIN Button**: Users can join or leave a community. Joining a community means that posts in that community will show in a user's feed.
 
 #### 3. Profile:
 - **Purpose**: Displays the current user's information.
@@ -45,7 +44,7 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 - **Nav Bar**:
   - **Community Name**: If a community view has been selected, that community's name is shown on the Nav
   - **Keyhole Logo**: Displays "Keyhole" over the general feed if no community view has been selected.
-  - **Exit Community View**: An 'x' button at the top left corner of the nav exits the community view and returns to the general feed.
+  - **Exit Community View**: An 'x' button at the top left corner of the nav exits the community page and returns to the general feed.
   - **Dropdown Menu**:
     - **Not Logged In**: Options to log in or sign up.
     - **Logged In**: Options to log out or create a community.
@@ -66,7 +65,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ## Community Detail
 
-> Clicking the 'VIEW' button on one of the community cards will apply a community filter to the feed, but will not navigate to that community's detail page. While on a specific 'community view,' users will still see their feed, including the Create Post Card, but the feed will only show posts from that community. Any posts created during this view will be posted to that community. To view a Community Detail Page, users can click the Community Card itself.
+> Clicking the 'VIEW' button on one of the community cards will navigate to that community's detail page. While on a community detail page, the feed will only show posts from that community. Any posts created during this view will be posted to that community.
 
 * Community Detail
 * Communities
