@@ -18,9 +18,10 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 ### Components:
 
 #### 1. Feed:
-- **Purpose**: Displays posts from Keyhole users.
+- **Purpose**: Displays posts from Keyhole users and allows user to post.
 - **Default Behavior**: Posts from communities the user belongs to are shown at the top of the feed, followed by other posts.
 - **Interactions**:
+  - **Create Post Card**: Users can post content to Keyhole and to a chosen community.
   - **LIKE and COMMENT Buttons**: Users can like or comment on any post in the feed.
   - **Post Card**: Clicking on a Post Card changes the feed to display that Post Detail Page.
   - **Community 'VIEW' Button**: Clicking this filters the feed to show posts belonging to that community only.
@@ -44,7 +45,6 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 - **Nav Bar**:
   - **Community Name**: If a community view has been selected, that community's name is shown on the Nav
   - **Keyhole Logo**: Displays "Keyhole" over the general feed if no community view has been selected.
-  - **Exit Community View**: An 'x' button at the top left corner of the nav exits the community page and returns to the general feed.
   - **Dropdown Menu**:
     - **Not Logged In**: Options to log in or sign up.
     - **Logged In**: Options to log out or create a community.
@@ -65,7 +65,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ## Community Detail
 
-> Clicking the 'VIEW' button on one of the community cards will navigate to that community's detail page. While on a community detail page, the feed will only show posts from that community. Any posts created during this view will be posted to that community.
+> Clicking the 'VIEW' button on one of the community cards will navigate to that community's detail page. While on a community detail page, the feed will only show posts from that community. Clicking the 'x' button on the left side of the nav will exit the community's detail page and return to the regular feed.
 
 * Community Detail
 * Communities
