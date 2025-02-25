@@ -8,7 +8,7 @@ These wireframes provide an overview of the structure and layout of Keyhole's fr
 * Communities
 * Profile
 
-<img width="1246" alt="image" src="https://github.com/user-attachments/assets/17da3407-f741-4262-a0a9-81322f7f25e8" />
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/db464602-71f4-4365-bd49-5a1306f5ba96" />
 
 ### Keyhole Homepage Functionality
 
