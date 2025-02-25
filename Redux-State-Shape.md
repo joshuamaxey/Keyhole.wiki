@@ -34,10 +34,6 @@ const initialState = {
     commentLikes: {},
     follows: {},
     communityMembers: {},
-  },
-  ui: {
-    loading: false,
-    error: null,
   }
 };
 
@@ -109,10 +105,6 @@ const state = {
       1: { id: 1, communityId: 1, userId: 1, joinedAt: "2025-01-23T12:10:00" },
       2: { id: 2, communityId: 1, userId: 2, joinedAt: "2025-01-23T12:15:00" },
     },
-  },
-  ui: {
-    loading: false,
-    error: null,
   }
 };
 ```
