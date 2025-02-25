@@ -83,11 +83,11 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 ### Current User
 
-<img width="1246" alt="image" src="https://github.com/user-attachments/assets/6d620f89-7a5d-47dc-b1d9-f49b7235b1e9" />
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/7ed1e962-b45f-49a1-8c6b-8042a8b371d3" />
 
 ### Another User
 
-<img width="1246" alt="image" src="https://github.com/user-attachments/assets/fa594a97-fb73-4a68-8634-a5c493b74df4" />
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/fd52dd4a-27a1-42ce-9f6e-a435b046e8a7" />
 
 ## Modals
 
