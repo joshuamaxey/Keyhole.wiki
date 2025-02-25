@@ -2,8 +2,6 @@
 
 User stories are concise, user-focused descriptions of functionality that capture the needs and goals of end-users. They articulate specific requirements from the perspective of the user and dive into the details of each feature, helping us to ensure that development is driven by user needs and priorities.
 
-Absolutely, let's update the User Stories to reflect the changes you've described. We'll focus on using modals for signing up, logging in, and the demo user functionality, as well as ensuring the logout process is clear.
-
 ## Users
 
 ### Sign Up
