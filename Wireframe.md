@@ -19,7 +19,7 @@ Keyhole is designed to be a truly 'single-page' application, ensuring a seamless
 
 #### 1. Feed:
 - **Purpose**: Displays posts from Keyhole users and allows user to post.
-- **Default Behavior**: Posts from communities the user belongs to are shown at the top of the feed, followed by other posts.
+- **Default Behavior**: Allows users to post. Posts from communities the user belongs to are shown at the top of the feed, followed by other posts.
 - **Interactions**:
   - **Create Post Card**: Users can post content to Keyhole and to a chosen community.
   - **LIKE and COMMENT Buttons**: Users can like or comment on any post in the feed.
