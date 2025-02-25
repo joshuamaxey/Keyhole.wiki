@@ -4,4 +4,4 @@ The Database Schema outlines the structure of the database used in the Keyhole a
 
 ## Schema
 
-<img width="1246" alt="image" src="https://github.com/user-attachments/assets/4e057c0e-f5f0-4265-a707-aa57f2219902" />
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/6e12a7d7-33e2-447c-84ab-a212153cdcb6" />
