@@ -71,7 +71,7 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 * Communities
 * Profile
 
-<img width="1246" alt="image" src="https://github.com/user-attachments/assets/643dc077-7241-4085-af0a-e7b8d2f884da" />
+<img width="1246" alt="image" src="https://github.com/user-attachments/assets/6d8421f0-43d9-40de-8d8a-082cdf3033ab" />
 
 ## Profile Detail
 
