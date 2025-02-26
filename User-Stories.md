@@ -73,7 +73,7 @@ Our user stories are concise, user-focused descriptions of functionality that ca
     - When I'm on the homepage:
 
         - I can see a list of posts from various communities, with posts from communities I belong to shown at the top.
-        - I can click on a community VIEW to filter the posts in my feed by a certain community.
+        - I can view a certain community's detail page to see only posts from that community
         - I can click on a Post Card to shift the feed to display the Post Detail page, displaying the full content of the post and comments.
         - So that I can browse and read posts created by other users.
 
@@ -170,14 +170,10 @@ Our user stories are concise, user-focused descriptions of functionality that ca
 
     - When I click the "VIEW" button on a Community Card in the Communities component:
 
-        - The feed will be filtered to show only posts from that community, while still displaying the general feed layout.
+        - The feed will shift to show that community's detail page and the posts in that community
+        - On the Community Detail page, I can see the full description of the community and all of the posts in that community
         - The community name will be displayed in the navbar at the top of the feed, replacing "Keyhole," with an "x" button to exit the community view.
         - So that I can browse and read posts related to the community.
-
-    - When I click on a Community Card in the Communities component:
-     
-        - The feed will shift to show the Community Detail page
-        - On the Community Detail page, I can see the full description of the community and all of the posts in that community
 
 ### Manage Communities
 
