@@ -31,7 +31,6 @@ The Feature List provides an overview of the key functionalities and capabilitie
 * Users should be able to edit and delete communities that they created
 * Users should be able to join and leave communities
 * Users should be able to view posts within a community
-* Users should be able to filter their feed by community
 
 ## Likes
 
