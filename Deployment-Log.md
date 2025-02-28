@@ -1,3 +1,5 @@
+## 2.28.25
+
 **ORIGINAL BUILD COMMAND**:
 
 npm install --prefix react-app && npm run build --prefix react-app && pip install -r requirements.txt && pip install psycopg2 && flask db upgrade && flask seed all
@@ -6,4 +8,4 @@ npm install --prefix react-app && npm run build --prefix react-app && pip instal
 
 npm install --prefix react-vite && npm run build --prefix react-vite && pip install -r requirements.txt && pip install psycopg2 && flask db upgrade && flask seed all
 
-**2.28.25** - Build successful and no DB issues. Models, migrations, and seeders complete and applied for users, posts, communities, and comments. NOTE that deployment process still hangs, so deployment never completes. But build is successful, indicating no DB issues currently.
+After build command update, build was successful and no DB issues. Models, migrations, and seeders complete and applied for users, posts, communities, and comments. NOTE that deployment process still hangs, so deployment never completes. But build is successful, indicating no DB issues currently.
