@@ -8,4 +8,6 @@ npm install --prefix react-app && npm run build --prefix react-app && pip instal
 
 npm install --prefix react-vite && npm run build --prefix react-vite && pip install -r requirements.txt && pip install psycopg2 && flask db upgrade && flask seed all
 
+**Fixed linter issue caused by useEffect called within conditional statement in SignupFormPage.jsx. Moved conditional to below useEffect to eliminate linter warning**
+
 After build command update, build was successful and no DB issues. Models, migrations, and seeders complete and applied for users, posts, communities, and comments. NOTE that deployment process still hangs, so deployment never completes. But build is successful, indicating no DB issues currently.
