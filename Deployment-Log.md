@@ -12,4 +12,6 @@ npm install --prefix react-vite && npm run build --prefix react-vite && pip inst
 
 After build command update, build was successful and no DB issues. Models, migrations, and seeders complete and applied for users, posts, communities, and comments. NOTE that deployment process still hangs, so deployment never completes. But build is successful, indicating no DB issues currently. **flask db upgrade and seed commands were successful✅**
 
-* **Added community_members join table, including model/migration/seeder. Flask db upgrade and seed commands were successful✅**
+* **Added community_members join table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
+
+* **Added follows table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
