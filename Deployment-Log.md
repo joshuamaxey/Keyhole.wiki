@@ -15,3 +15,5 @@ After build command update, build was successful and no DB issues. Models, migra
 * **Added community_members join table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
 
 * **Added follows table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
+
+* **Updated Posts seeder data to include community_ids. Pushed to production, Flask db upgrade and seed commands were successful✅**
