@@ -1,6 +1,6 @@
 # Welcome to the Keyhole wiki!
 
-This wiki includes:
+## This wiki includes:
 
 * README
 * Feature List
