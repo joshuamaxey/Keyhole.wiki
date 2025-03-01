@@ -22,4 +22,4 @@ After build command update, build was successful and no DB issues. Models, migra
 
 * **Added comment_likes table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
 
-All database tables complete. DB migrated and seeded successfully in production environment.
+All database tables complete. DB migrated and seeded successfully in local and production environments.
