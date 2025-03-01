@@ -19,3 +19,7 @@ After build command update, build was successful and no DB issues. Models, migra
 * **Updated Posts seeder data to include community_ids. Pushed to production, Flask db upgrade and seed commands were successful✅**
 
 * **Added post_likes table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
+
+* **Added comment_likes table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
+
+All database tables complete. DB migrated and seeded successfully in production environment.
