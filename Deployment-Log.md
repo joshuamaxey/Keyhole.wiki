@@ -24,6 +24,6 @@ After build command update, build was successful and no DB issues. Models, migra
 
 All database tables complete. DB migrated and seeded successfully in local and production environments.
 
-## 2.28.25
+## 3.2.25
 
 Completed all auth routes and tested successfully in local environment using PostMan. Pushed to production. Build is successful on Render.com in local environment, and db is still upgraded and seeded correctly. **But right now the deployment still hangs after build is successful, so the app never actually deploys. Until this is fixed, we can't test any of our backend routes in the production environment. A support ticket has been submitted to Render.com and I've posted a question in the Lecture Questions channel of App Academy's Discord server.**
