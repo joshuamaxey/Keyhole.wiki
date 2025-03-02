@@ -78,6 +78,40 @@ Returns the information about the current user that is logged in.
 }
 ```
 
+### Get All Users
+
+Returns a list of all users.
+
+* Require Authentication: ❌ No 
+* Request
+  * Method: GET
+  * Route path: `/api/users`
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "users": [
+        {
+          "id": 1,
+          "username": "User1",
+          "bio": "This is User1's bio"
+        },
+        {
+          "id": 2,
+          "username": "User2",
+          "bio": "This is User2's bio"
+        }
+        // other users
+      ]
+    }
+    ```
+
 ### Log In a User
 
 Logs in a current user with valid credentials and returns the current user's information.
