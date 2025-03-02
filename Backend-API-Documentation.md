@@ -2,11 +2,9 @@
 
 The Backend API Documentation provides a guide to the endpoints and functionalities of the Keyhole application. It is organized by feature and outlines the available routes, request methods, expected request bodies, and the structure of both successful and error responses. Understanding the API helps us to effectively interact with the backend services of the application.
 
-## USER ROUTES
+## AUTH / USER ROUTES
 
 ### Get the Current User 
-
-(**NOTE**: MOVED TO AUTH ROUTES)
 
 Returns the information about the current user that is logged in.
 
