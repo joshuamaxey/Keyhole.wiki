@@ -4,14 +4,14 @@ The Backend API Documentation provides a guide to the endpoints and functionalit
 
 ## USER ROUTES
 
-### Get the Current User
+### Get the Current User (**NOTE**: MOVED TO AUTH ROUTES)
 
 Returns the information about the current user that is logged in.
 
 * Require Authentication: ✅ Yes 
 * Request
   * Method: GET
-  * Route path: `/api/session/current`
+  * Route path: `/api/auth/current_user_info`
   * Body: none
 
 * Successful Response when there is a logged-in user
