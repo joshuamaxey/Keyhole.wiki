@@ -4,7 +4,9 @@ The Backend API Documentation provides a guide to the endpoints and functionalit
 
 ## USER ROUTES
 
-### Get the Current User (**NOTE**: MOVED TO AUTH ROUTES)
+### Get the Current User 
+
+(**NOTE**: MOVED TO AUTH ROUTES)
 
 Returns the information about the current user that is logged in.
 
