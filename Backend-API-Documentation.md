@@ -621,7 +621,7 @@ Allows an authenticated user to delete one of their comments.
     {
       "message": "Comment successfully deleted."
     }
-```
+    ```
 
 ## **COMMUNITY ROUTES**  
 
