@@ -538,10 +538,10 @@ Retrieves all comments associated with a specific post.
 
 Allows an authenticated user to create a comment on a specific post.
 
-* Require Authentication: ✅ Yes 
+* Require Authentication: ✅ Yes
 * Request
   * Method: POST
-  * Route path: `/api/posts/:postId/comments`
+  * Route path: `/api/posts/:post_id/comments`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -559,11 +559,11 @@ Allows an authenticated user to create a comment on a specific post.
     ```json
     {
       "id": 2,
-      "postId": 10,
-      "userId": 3,
+      "post_id": 10,
+      "user_id": 3,
       "content": "This is my comment.",
-      "createdAt": "2025-02-18T12:30:00Z",
-      "updatedAt": "2025-02-18T12:30:00Z"
+      "created_at": "2025-02-18T12:30:00Z",
+      "updated_at": "2025-02-18T12:30:00Z"
     }
     ```
 
