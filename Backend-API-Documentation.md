@@ -511,7 +511,7 @@ Retrieves all comments associated with a specific post.
 * Require Authentication: ❌ No
 * Request
   * Method: GET
-  * Route path: `/api/posts/:postId/comments`
+  * Route path: `/api/posts/:post_id/comments`
   * Body: none
 
 * Successful Response
@@ -524,11 +524,11 @@ Retrieves all comments associated with a specific post.
       "comments": [
         {
           "id": 1,
-          "postId": 10,
-          "userId": 2,
+          "post_id": 10,
+          "user_id": 2,
           "content": "This is a comment.",
-          "createdAt": "2025-02-18T12:00:00Z",
-          "updatedAt": "2025-02-18T12:00:00Z"
+          "created_at": "2025-02-18T12:00:00Z",
+          "updated_at": "2025-02-18T12:00:00Z"
         }
       ]
     }
