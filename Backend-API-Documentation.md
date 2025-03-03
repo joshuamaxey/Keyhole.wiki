@@ -387,7 +387,7 @@ Retrieves a list of all posts.
 
 **Method**: `GET`
 
-**Route**: `/api/posts/:community_id/`
+**Route**: `/api/posts/community/:community_id/`
 
 **Request Headers**:
   - `Content-Type`: `application/json`
