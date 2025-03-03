@@ -605,10 +605,11 @@ Allows an authenticated user to update one of their comments.
 
 Allows an authenticated user to delete one of their comments.
 
-* Require Authentication: ✅ Yes 
+* Require Authentication: ✅ Yes
+* Require Authorization: ✅ Yes
 * Request
   * Method: DELETE
-  * Route path: `/api/comments/:commentId`
+  * Route path: `/api/comments/:comment_id`
   * Body: none
 
 * Successful Response
@@ -620,7 +621,7 @@ Allows an authenticated user to delete one of their comments.
     {
       "message": "Comment successfully deleted."
     }
-    ```
+```
 
 ## **COMMUNITY ROUTES**  
 
