@@ -699,6 +699,55 @@ Retrieves details about a specific community.
 
 ---
 
+### Get Community Members
+
+**Description**: Retrieves a list of all members of a specific community.
+
+**Method**: `GET`
+
+**Route**: `/api/communities/:community_id/members/`
+
+**Request Headers**:
+  - `Content-Type`: `application/json`
+
+**Request Body**: None
+
+**Successful Response**:
+- **Status Code**: `200 OK`
+- **Headers**:
+  - `Content-Type`: `application/json`
+- **Body**:
+
+```json
+{
+  "members": [
+    {
+      "id": 1,
+      "username": "user1",
+      "email": "user1@example.com"
+    },
+    {
+      "id": 2,
+      "username": "user2",
+      "email": "user2@example.com"
+    }
+  ]
+}
+```
+
+### Error Response: Community Not Found
+
+**Status Code**: `404 Not Found`
+**Headers**:
+  - `Content-Type`: `application/json`
+**Body**:
+
+```json
+{
+  "message": "Community not found"
+}
+```
+
 ### **Create a Community**  
 Allows an authenticated user to create a new community.  
 
