@@ -571,10 +571,11 @@ Allows an authenticated user to create a comment on a specific post.
 
 Allows an authenticated user to update one of their comments.
 
-* Require Authentication: ✅ Yes 
+* Require Authentication: ✅ Yes
+* Require Authorization: ✅ Yes
 * Request
   * Method: PUT
-  * Route path: `/api/comments/:commentId`
+  * Route path: `/api/comments/:comment_id`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -592,11 +593,11 @@ Allows an authenticated user to update one of their comments.
     ```json
     {
       "id": 2,
-      "postId": 10,
-      "userId": 3,
+      "post_id": 10,
+      "user_id": 3,
       "content": "Updated comment content.",
-      "createdAt": "2025-02-18T12:30:00Z",
-      "updatedAt": "2025-02-18T12:45:00Z"
+      "created_at": "2025-02-18T12:30:00Z",
+      "updated_at": "2025-02-18T12:45:00Z"
     }
     ```
 
