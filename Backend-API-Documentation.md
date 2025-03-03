@@ -735,7 +735,7 @@ Retrieves details about a specific community.
 }
 ```
 
-### Error Response: Community Not Found
+- **Error Response: Community Not Found**
 
 **Status Code**: `404 Not Found`
 **Headers**:
