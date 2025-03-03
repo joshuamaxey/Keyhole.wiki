@@ -454,6 +454,7 @@ Creates a new post.
 Updates an existing post.
 
 * Require Authentication: ✅ Yes 
+* Require Authorization: ✅ Yes 
 * Request
   * Method: PUT
   * Route path: `/api/posts/:post_id`
@@ -489,6 +490,7 @@ Updates an existing post.
 Deletes a post.
 
 * Require Authentication: ✅ Yes 
+* Require Authorization: ✅ Yes 
 * Request
   * Method: DELETE
   * Route path: `/api/posts/:post_id`
