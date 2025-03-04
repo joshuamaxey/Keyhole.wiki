@@ -27,3 +27,17 @@ All database tables complete. DB migrated and seeded successfully in local and p
 ## 3.2.25
 
 Completed all auth routes and tested successfully in local environment using PostMan. Pushed to production. Build is successful on Render.com in local environment, and db is still upgraded and seeded correctly. **But right now the deployment still hangs after build is successful, so the app never actually deploys. Until this is fixed, we can't test any of our backend routes in the production environment. I've done some research and it appears that this issue can be caused by the Country that a service is located in, or could be related to an issue on Render's side (https://community.render.com/t/web-service-deployment-is-stuck-on-build-successful/22884) A support ticket has been submitted to Render.com and I've posted a question in the Lecture Questions channel of App Academy's Discord server.**
+
+## 3.3.25
+
+* **Completed backend routes and tested in local environment using PostMan including error-handling. Pushed to production.**✅
+
+* **Removed --view prefix from vite build command in react-vite/package.json. This issue fixed the hanging deployment. Build, migrating, and seeding is now successful on Render.com** ✅
+
+❗With build successful and no longer hanging, PostgreSQL errors are now preventing successful deployment❗
+
+* **Updated create_users_table migration to include created_at and updated_at columns as TIMESTAMPs instead of INTEGERs**✅
+
+* **Refactored incorrect undo_comments() function in comments seeder.**✅
+
+* **Added 'add_prefix_for_prod' prefix to foreign keys in all model files**✅
