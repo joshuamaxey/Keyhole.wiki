@@ -30,14 +30,14 @@ Completed all auth routes and tested successfully in local environment using Pos
 
 ## 3.3.25
 
-* **Completed backend routes and tested in local environment using PostMan including error-handling. Pushed to production.**✅
+* **Completed backend routes and tested in local environment using PostMan including error-handling. Pushed to production.** ✅
 
 * **Removed --view prefix from vite build command in react-vite/package.json. This issue fixed the hanging deployment. Build, migrating, and seeding is now successful on Render.com** ✅
 
 ❗With build successful and no longer hanging, PostgreSQL errors are now preventing successful deployment❗
 
-* **Updated create_users_table migration to include created_at and updated_at columns as TIMESTAMPs instead of INTEGERs**✅
+* **Updated create_users_table migration to include created_at and updated_at columns as TIMESTAMPs instead of INTEGERs** ✅
 
-* **Refactored incorrect undo_comments() function in comments seeder.**✅
+* **Refactored incorrect undo_comments() function in comments seeder** ✅
 
-* **Added 'add_prefix_for_prod' prefix to foreign keys in all model files**✅
+* **Added 'add_prefix_for_prod' prefix to foreign keys in all model files** ✅
