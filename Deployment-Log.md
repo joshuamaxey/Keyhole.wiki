@@ -10,6 +10,10 @@ npm install --prefix react-vite && npm run build --prefix react-vite && pip inst
 
 * **Fixed linter issue caused by useEffect called within conditional statement in SignupFormPage.jsx. Moved conditional to below useEffect to eliminate linter warning**
 
+**DROP SCHEMA PSQL COMMAND**:
+
+* DROP SCHEMA keyhole_schema CASCADE
+
 After build command update, build was successful and no DB issues. Models, migrations, and seeders complete and applied for users, posts, communities, and comments. NOTE that deployment process still hangs, so deployment never completes. But build is successful, indicating no DB issues currently. **flask db upgrade and seed commands were successful✅**
 
 * **Added community_members join table, including model/migration/seeder. Pushed to production, Flask db upgrade and seed commands were successful✅**
