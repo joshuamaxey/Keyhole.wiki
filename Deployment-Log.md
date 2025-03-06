@@ -45,3 +45,7 @@ Completed all auth routes and tested successfully in local environment using Pos
 * **Refactored incorrect undo_comments() function in comments seeder** ✅
 
 * **Added 'add_prefix_for_prod' prefix to foreign keys in all model files** ✅
+
+## 3.6.25
+
+Deployment successful
