@@ -111,3 +111,26 @@ The Keyhole homepage is designed to provide a consistent and intuitive user expe
 
 <img width="1246" alt="image" src="https://github.com/user-attachments/assets/83333c36-5c5d-4c25-b495-cb7ef3e8853d" />
 
+## Color Scheme
+
+Dark Theme Color Palette
+
+1. Deep Charcoal (Primary Background)
+    - Hex: #121212
+    - Description: A solid black-gray tone that’s perfect for the app's main background. It provides a modern, minimalist foundation.
+
+2. Slate Blue-Gray (Secondary Background or Card Backgrounds)
+    - Hex: #1E1E2E
+    - Description: A subtle blue-gray tone for cards, modals, or secondary sections, adding just enough contrast without overwhelming.
+
+3. Steel Gray (Text or Muted Borders)
+    - Hex: #474A57
+    - Description: A medium-gray with a slightly metallic edge, perfect for neutral text, icons, or border lines.
+
+4. Cool Light Gray (Highlight Text or Muted Elements)
+    - Hex: #A1A6B0
+    - Description: A soft light gray for secondary text, dividers, or muted UI elements to ensure readability.
+
+5. Electric Blue (Accent or Interactive Elements)
+    - Hex: #007BFF
+    - Description: A vibrant blue to make buttons, links, and interactive components pop on the dark background.
